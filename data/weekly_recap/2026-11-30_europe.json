@@ -1,0 +1,1040 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-11-30T02:41:03Z",
+  "category": "match_recap",
+  "league_type": "europe",
+  "date": "2026-11-30",
+  "questions": [
+    {
+      "id": "w_10001",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "ucl",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "UEFAチャンピオンズリーグ",
+        "日本人選手",
+        "リール",
+        "バイエルン・ミュンヘン"
+      ],
+      "text": "2026年11月25日に行われたUEFAチャンピオンズリーグ第5節で、リールはバイエルン・ミュンヘンに2-1で勝利しました。この試合でリールの同点ゴールを決めた日本人選手は誰でしょう？",
+      "options": [
+        "上田綺世",
+        "堂安律",
+        "南野拓実",
+        "中村敬斗"
+      ],
+      "answerIndex": 0,
+      "explanation": "リールはウパメカノに先制されましたが、上田綺世の同点ゴールと相手のオウンゴールで2-1の逆転勝利を収めました。",
+      "trivia": "この試合での敗戦は、バイエルン・ミュンヘンにとって今季の公式戦全コンペティションを通じて初めての黒星となりました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 5,
+        "matchDate": "2026-11-25",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10002",
+      "quizType": "weekly",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "プレミアリーグ",
+        "エヴァートン",
+        "リヴァプール"
+      ],
+      "text": "2026年11月29日に行われたプレミアリーグ第12節、エヴァートン対リヴァプールによる「マージーサイド・ダービー」の試合結果はどうなったでしょう？",
+      "options": [
+        "1-1の引き分け",
+        "リヴァプールが2-1で勝利",
+        "エヴァートンが1-0で勝利",
+        "0-0の引き分け"
+      ],
+      "answerIndex": 0,
+      "explanation": "試合は前半早々にソボスライのゴールでリヴァプールが先制しましたが、エヴァートンがオウンゴールで追いつき、1-1の引き分けに終わりました。",
+      "trivia": "マージーサイド・ダービーは世界で最も歴史と熱気のあるダービーマッチの1つですが、今回で通算249回目となる伝統の一戦でした。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 12,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      },
+      "difficulty": "normal"
+    },
+    {
+      "id": "w_10003",
+      "quizType": "weekly",
+      "region": "world",
+      "league": "laliga",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "ラ・リーガ",
+        "レアル・マドリード",
+        "退場"
+      ],
+      "text": "2026年11月28日のラ・リーガで、レアル・マドリードはホームでアラベスに1-2の逆転負けを喫しました。この試合でシミュレーションをとられて退場処分を受けた選手は誰でしょう？",
+      "options": [
+        "ジュード・ベリンガム",
+        "ヴィニシウス・ジュニオール",
+        "キリアン・ムバッペ",
+        "フェデリコ・バルベルデ"
+      ],
+      "answerIndex": 0,
+      "explanation": "ムバッペのゴールで先制したレアル・マドリードでしたが、ジュード・ベリンガムがダイビングの判定で退場となり、数的不利から逆転を許してしまいました。",
+      "trivia": "レアル・マドリードはこの手痛い敗戦により公式戦の連勝がストップし、ライバルのアトレティコ・マドリードやバルセロナに勝ち点で差をつけられる形となりました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 14,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      },
+      "difficulty": "normal"
+    },
+    {
+      "id": "w_10004",
+      "quizType": "weekly",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "プレミアリーグ",
+        "マンチェスター・ユナイテッド"
+      ],
+      "text": "2026年11月28日、マウリシオ・ポチェッティーノ監督のホームデビュー戦となったマンチェスター・ユナイテッドですが、この試合で0-4の大敗を喫してしまいました。相手クラブはどこでしょう？",
+      "options": [
+        "ブレントフォード",
+        "フラム",
+        "クリスタル・パレス",
+        "ボーンマス"
+      ],
+      "answerIndex": 0,
+      "explanation": "マンチェスター・ユナイテッドはオールド・トラッフォードでのポチェッティーノ体制初陣でしたが、ブレントフォードに0-4とまさかの大敗を喫しました。",
+      "trivia": "守備陣の崩壊が目立ったこの試合では、試合終了のホイッスルとともにホームのファンから容赦ないブーイングが浴びせられました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 12,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      },
+      "difficulty": "normal"
+    },
+    {
+      "id": "w_10005",
+      "quizType": "weekly",
+      "region": "world",
+      "league": "seriea",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "セリエA",
+        "ユヴェントス",
+        "退場"
+      ],
+      "text": "2026年11月29日、ユヴェントスはアウェイでコモに0-3の敗戦を喫しました。この試合の開始わずか5分で相手選手を叩いてしまい、一発退場となったフランス代表FWは誰でしょう？",
+      "options": [
+        "ランダル・コロ・ムアニ",
+        "マルクス・テュラム",
+        "ウスマン・デンベレ",
+        "キングスレイ・コマン"
+      ],
+      "answerIndex": 0,
+      "explanation": "ユヴェントスのコロ・ムアニは開始5分にコモのDFアレックス・バジェとの接触で冷静さを失い、レッドカードを提示されて試合のプランを大きく壊してしまいました。",
+      "trivia": "数的優位に立ったコモはドウヴィカスの2ゴールなどで躍動し、強豪ユヴェントスから見事に勝ち点3を奪い取りました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 13,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      },
+      "difficulty": "normal"
+    },
+    {
+      "id": "w_10006",
+      "quizType": "weekly",
+      "region": "world",
+      "league": "laliga",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "ラ・リーガ",
+        "バルセロナ",
+        "ハットトリック"
+      ],
+      "text": "2026年11月29日のラ・リーガで、首位のバルセロナは敵地でデポルティーボ・ラ・コルーニャに5-1で大勝しました。この試合でハットトリックを達成した選手は誰でしょう？",
+      "options": [
+        "ハフィーニャ",
+        "ラミン・ヤマル",
+        "ダニ・オルモ",
+        "ロベルト・レヴァンドフスキ"
+      ],
+      "answerIndex": 0,
+      "explanation": "ブラジル代表FWのハフィーニャが後半に怒涛のゴールラッシュを見せてハットトリックを達成し、バルセロナの勝利に大きく貢献しました。",
+      "trivia": "この試合ではハフィーニャのほかにラミン・ヤマルやダニ・オルモもゴールを記録し、ハンジ・フリック監督率いるバルセロナの攻撃力が爆発しました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 14,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      },
+      "difficulty": "normal"
+    },
+    {
+      "id": "w_10007",
+      "quizType": "weekly",
+      "region": "world",
+      "league": "ucl",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "UEFAチャンピオンズリーグ",
+        "マンチェスター・ユナイテッド"
+      ],
+      "text": "2026年11月25日のUEFAチャンピオンズリーグで、マンチェスター・ユナイテッドはスポルティングと2-2で引き分けました。終盤に痛恨のミスを犯し、同点弾を許してしまったユナイテッドのベルギー代表GKは誰でしょう？",
+      "options": [
+        "センネ・ラメンス",
+        "クーン・カステールス",
+        "アルトゥール・テアテ",
+        "シモン・ミニョレ"
+      ],
+      "answerIndex": 0,
+      "explanation": "2025年に加入したベルギー代表のセンネ・ラメンスですが、この試合では終盤に致命的なミスを犯し、スポルティングのルイス・スアレスに同点ゴールを許してしまいました。",
+      "trivia": "ラメンスは昨シーズンのプレミアリーグでベストトランスファーに選ばれるほどの活躍を見せましたが、今シーズンはミスが目立ちスタメンの座が危ぶまれています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 5,
+        "matchDate": "2026-11-25",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      },
+      "difficulty": "normal"
+    },
+    {
+      "id": "w_10008",
+      "quizType": "weekly",
+      "region": "world",
+      "league": "bundesliga",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "ブンデスリーガ",
+        "バイエルン・ミュンヘン",
+        "退場"
+      ],
+      "text": "2026年11月28日に行われたブンデスリーガで、バイエルン・ミュンヘンは敵地でハンブルガーSVと0-0で引き分けました。この試合でレッドカードを受け退場したバイエルンの選手は誰でしょう？",
+      "options": [
+        "ヨシュア・キミッヒ",
+        "レオン・ゴレツカ",
+        "ダヨ・ウパメカノ",
+        "ハリー・ケイン"
+      ],
+      "answerIndex": 0,
+      "explanation": "怪我人が続出しているバイエルン・ミュンヘンでしたが、この試合ではヨシュア・キミッヒが退場して数的不利に陥り、スコアレスドローに終わりました。",
+      "trivia": "公式戦初黒星を喫した直後の試合だったため立て直しが期待されましたが、厳しいチーム状況のなかで辛くも勝ち点1を拾う結果となりました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 11,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      },
+      "difficulty": "normal"
+    },
+    {
+      "id": "w_10009",
+      "quizType": "weekly",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "プレミアリーグ",
+        "アーセナル",
+        "マンチェスター・シティ"
+      ],
+      "text": "2026年11月29日に行われたプレミアリーグの首位攻防戦、アーセナル対マンチェスター・シティの大一番の試合結果はどうなったでしょう？",
+      "options": [
+        "2-2の引き分け",
+        "アーセナルが2-1で勝利",
+        "マンチェスター・シティが3-1で勝利",
+        "1-1の引き分け"
+      ],
+      "answerIndex": 0,
+      "explanation": "エミレーツ・スタジアムで行われた熱戦は、終盤に際どい判定が絡む荒れ模様の展開となり、両者譲らず2-2の引き分けに終わりました。",
+      "trivia": "プレミアリーグのタイトルを争うライバル同士の対決は近年ますますヒートアップしており、今回も激しい主導権争いが繰り広げられました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 12,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      },
+      "difficulty": "normal"
+    },
+    {
+      "id": "w_10010",
+      "quizType": "weekly",
+      "region": "world",
+      "league": "seriea",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "セリエA",
+        "インテル",
+        "フランス代表"
+      ],
+      "text": "2026年11月28日、インテルはホームでジェノアに4-0の快勝を収めました。この試合で2ゴールを奪い、勝利に大きく貢献したフランス代表ストライカーは誰でしょう？",
+      "options": [
+        "マルクス・テュラム",
+        "ラウタロ・マルティネス",
+        "バンジャマン・パヴァール",
+        "オリヴィエ・ジルー"
+      ],
+      "answerIndex": 0,
+      "explanation": "インテルはラウタロ・マルティネスのゴールなどで主導権を握り、さらにマルクス・テュラムが2得点を挙げて相手を突き放しました。",
+      "trivia": "父リリアン・テュラムもかつてセリエAで名を馳せた名ディフェンダーですが、息子マルクスはインテルの強力な得点源としてスクデット争いを牽引しています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 13,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      },
+      "difficulty": "normal"
+    },
+    {
+      "id": "w_10011",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "laliga",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-world-standings",
+      "tags": [
+        "ラ・リーガ",
+        "得点王",
+        "バルセロナ",
+        "ラフィーニャ",
+        "ハットトリック"
+      ],
+      "text": "2026-27シーズンのラ・リーガにおいて、2026年11月29日のデポルティーボ戦でハットトリックを達成し、得点ランキング首位を独走しているバルセロナの選手は誰でしょう？",
+      "options": [
+        "ラフィーニャ",
+        "キリアン・ムバッペ",
+        "ロベルト・レヴァンドフスキ",
+        "ラミン・ヤマル"
+      ],
+      "answerIndex": 0,
+      "explanation": "ラフィーニャは2026年11月29日のデポルティーボ・ラ・コルーニャ戦で3ゴールを奪い、得点数を18ゴールまで伸ばして得点王（ピチーチ）争いでムバッペらを大きくリードしています。",
+      "trivia": "この試合でバルセロナは敵地リアソールで5-1の大勝を収め、リーグ首位の座をさらに強固なものにしました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 14,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10012",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-world-standings",
+      "tags": [
+        "プレミアリーグ",
+        "アーセナル",
+        "首位"
+      ],
+      "text": "2026-27シーズンのプレミアリーグにおいて、2026年11月末（第12節終了）時点で2位のマンチェスター・シティに勝ち点差をつけて単独首位に立っているクラブはどこでしょう？",
+      "options": [
+        "アーセナル",
+        "マンチェスター・シティ",
+        "リヴァプール",
+        "チェルシー"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年11月末（第12節終了）時点で、アーセナルは勝ち点29を獲得し、2位のマンチェスター・シティ（勝ち点23）に大きく差をつけて首位を走っています。",
+      "trivia": "アーセナルは直前のシーズンにもプレミアリーグを制しており、今季は強豪ひしめくリーグでの連覇を目指すシーズンとなっています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 12,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10013",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "seriea",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-world-standings",
+      "tags": [
+        "セリエA",
+        "ラツィオ",
+        "無敗",
+        "首位"
+      ],
+      "text": "2026-27シーズンのセリエAにおいて、2026年11月末（第13節終了）時点で開幕から11勝2分と無敗をキープし、単独首位に立っているクラブはどこでしょう？",
+      "options": [
+        "ラツィオ",
+        "インテル",
+        "ASローマ",
+        "ユヴェントス"
+      ],
+      "answerIndex": 0,
+      "explanation": "ラツィオは2026年11月末までのリーグ戦13試合を11勝2分と無敗で乗り切り、勝ち点35を獲得してインテルやローマを抑えて首位に立っています。",
+      "trivia": "2位には同じ街を本拠地とするASローマ（勝ち点33）がつけており、首都ローマの2クラブが上位を独占する熱い展開となっています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 13,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10014",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-world-standings",
+      "tags": [
+        "プレミアリーグ",
+        "得点ランキング",
+        "リヴァプール",
+        "アレクサンデル・イサク"
+      ],
+      "text": "2026-27シーズンのプレミアリーグ得点ランキング（2026年11月末時点）において、首位のアーリング・ハーランドを追いかけ、2位につけているリヴァプール所属のストライカーは誰でしょう？",
+      "options": [
+        "アレクサンデル・イサク",
+        "ダルウィン・ヌニェス",
+        "コーディ・ガクポ",
+        "ディオゴ・ジョタ"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年11月末時点のプレミアリーグ得点ランキングで、リヴァプールに所属するアレクサンデル・イサクが7ゴールを挙げ、ハーランド（9ゴール）に次ぐ2位につけています。",
+      "trivia": "ニューカッスルでのブレイクを経てリヴァプールへとステップアップしたイサクは、持ち前の高い決定力を発揮して新たな得点源として活躍しています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 12,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10015",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "world",
+      "league": "seriea",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-world-standings",
+      "tags": [
+        "セリエA",
+        "得点王",
+        "ASローマ",
+        "ドニエル・マレン"
+      ],
+      "text": "2026-27シーズンのセリエAにおいて、2026年11月末時点で12ゴールを挙げ、得点ランキングトップに立っているASローマ所属のオランダ人フォワードは誰でしょう？",
+      "options": [
+        "ドニエル・マレン",
+        "メンフィス・デパイ",
+        "ジョシュア・ザークツィー",
+        "ブライアン・ブロビー"
+      ],
+      "answerIndex": 0,
+      "explanation": "オランダ代表としてもプレーするドニエル・マレンは、2026-27シーズンのASローマでゴールを量産し、11月末時点で12ゴールを挙げてセリエA得点ランキングの首位に立っています。",
+      "trivia": "マレンの活躍もあり、ASローマは11月末時点でリーグトップとなる13試合40得点という驚異的な攻撃力を誇っています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10016",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "world",
+      "league": "bundesliga",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-world-standings",
+      "tags": [
+        "ブンデスリーガ",
+        "首位",
+        "ドルトムント"
+      ],
+      "text": "2026-27シーズンのドイツ・ブンデスリーガにおいて、2026年11月末の試合を終えた時点でバイエルンやフライブルクを抑えて単独首位に立っているクラブはどこでしょう？",
+      "options": [
+        "ボルシア・ドルトムント",
+        "バイエルン・ミュンヘン",
+        "RBライプツィヒ",
+        "フライブルク"
+      ],
+      "answerIndex": 0,
+      "explanation": "ボルシア・ドルトムントは2026年11月29日のレヴァークーゼン戦にも1-0で勝利し、勝ち点24を獲得してバイエルンやフライブルク（勝ち点22）を抑え首位に立っています。",
+      "trivia": "ドルトムントと2位バイエルンの勝ち点差はわずか2ポイントであり、2026-27シーズンのマイスター争いは序盤から非常に激しいものになっています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 11,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10017",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "海外日本人選手",
+      "categoryId": "weekly-world-japanese",
+      "tags": [
+        "伊東純也",
+        "谷口彰悟",
+        "ゲンク",
+        "シント・トロイデン",
+        "ベルギーリーグ"
+      ],
+      "text": "2026年11月29日に行われたベルギー1部リーグの「リンブルフ・ダービー」シント・トロイデン対ゲンク戦（3-3）で、後半アディショナルタイムに劇的な同点ヘディング弾を決めた日本人選手は誰でしょうか？",
+      "options": [
+        "谷口彰悟",
+        "冨安健洋",
+        "板倉滉",
+        "町田浩樹"
+      ],
+      "answerIndex": 0,
+      "explanation": "シント・トロイデンの谷口彰悟が後半ATに同点ゴールを記録しました。なお、ゲンクの伊東純也はこの試合でわずか2分間に2アシストを記録しています。",
+      "trivia": "この試合でシント・トロイデンは谷口彰悟、小久保玲央ブライアンなど合計7人もの日本人選手がピッチに立ちました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10018",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "海外日本人選手",
+      "categoryId": "weekly-world-japanese",
+      "tags": [
+        "田中碧",
+        "坂元達裕",
+        "リーズ",
+        "コヴェントリー",
+        "プレミアリーグ"
+      ],
+      "text": "2026年11月28日のプレミアリーグ第12節で、田中碧が所属するリーズと坂元達裕が所属するコヴェントリーの日本人対決が実現しました。この試合の勝者はどちらでしょうか？",
+      "options": [
+        "リーズ（3-0で勝利）",
+        "コヴェントリー（3-0で勝利）",
+        "リーズ（1-0で勝利）",
+        "引き分け（1-1）"
+      ],
+      "answerIndex": 0,
+      "explanation": "田中碧が先発したリーズが、坂元達裕が先発したコヴェントリーに3-0で快勝しました。田中は3点目の起点となるなど活躍を見せました。",
+      "trivia": "この勝利により、リーズは今シーズンのリーグ戦で初となる3連勝を達成しました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 12,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10019",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "ligue1",
+      "team": null,
+      "teamId": null,
+      "category": "海外日本人選手",
+      "categoryId": "weekly-world-japanese",
+      "tags": [
+        "上田綺世",
+        "リール",
+        "リーグ・アン"
+      ],
+      "text": "負傷から復帰したリールの上田綺世は、2026年11月28日に行われたリーグ・アン第12節のル・マン戦で今季リーグ戦3ゴール目を記録しました。このゴールのシュートの形はどのようなものだったでしょうか？",
+      "options": [
+        "ゴールに背を向けた状態からのバックヘッド",
+        "ペナルティエリア外からの強烈なミドルシュート",
+        "ドリブルでGKをかわしての流し込み",
+        "アクロバティックなオーバーヘッドキック"
+      ],
+      "answerIndex": 0,
+      "explanation": "61分に浮き玉のパスに抜け出した上田は、ゴールに背を向けながらバックヘッドでネットを揺らしました。地元メディアからも高い評価を受けました。",
+      "trivia": "上田はこの試合の前半にネットを揺らしたものの、直前のプレーがファウルと判定され、CLバイエルン戦に続いて2試合連続で\"幻のゴール\"を経験しています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 12,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10020",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "bundesliga",
+      "team": null,
+      "teamId": null,
+      "category": "海外日本人選手",
+      "categoryId": "weekly-world-japanese",
+      "tags": [
+        "鈴木唯人",
+        "フライブルク",
+        "ブンデスリーガ"
+      ],
+      "text": "2026年11月29日に行われたブンデスリーガ第11節のフライブルク対ライプツィヒ戦で、鈴木唯人が後半に見せた、ファンを大いに沸かせたプレーは次のうちどれでしょうか？",
+      "options": [
+        "自陣深くから約70mの独走ドリブル",
+        "ハーフウェーラインからの超ロングシュート",
+        "ヒールでの股抜きアシスト",
+        "CKからの直接ゴール"
+      ],
+      "answerIndex": 0,
+      "explanation": "59分に自陣深くでボールを回収した鈴木唯人は、約70mを独走するドリブルで2人のDFを置き去りにしました。最後のシュートはGKに阻まれましたが、その推進力が絶賛されました。",
+      "trivia": "この試合で鈴木は後半34分にベンチに下がりましたが、交代でピッチに入ったのは同じくフライブルクに所属する日本人ストライカーの後藤啓介でした。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 11,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10021",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "海外日本人選手",
+      "categoryId": "weekly-world-japanese",
+      "tags": [
+        "守田英正",
+        "ハル・シティ",
+        "プレミアリーグ"
+      ],
+      "text": "2026年夏にスポルティングからプレミアリーグのハル・シティへ移籍した守田英正ですが、11月下旬にヤキロヴィッチ監督からさらなる戦線離脱が明言されました。復帰はいつ頃になると見込まれているでしょうか？",
+      "options": [
+        "2027年以降",
+        "2026年12月中旬",
+        "2026年の年内最終戦",
+        "明確な復帰時期は未定"
+      ],
+      "answerIndex": 0,
+      "explanation": "ヤキロヴィッチ監督は11月末時点で、ふくらはぎの違和感により「あと4週間ほど離脱する」と明言しました。これにより年内の復帰は絶望的となり、復帰は2027年になる見通しです。",
+      "trivia": "守田はプレシーズンでの負傷で出遅れた後、一度は復帰を果たしましたが、内転筋の問題やふくらはぎの違和感など度重なる負傷に悩まされており、本人も落胆していると報じられています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10022",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "bundesliga",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-world-player",
+      "tags": [
+        "バイエルン",
+        "ヨシュア・キミッヒ",
+        "退場"
+      ],
+      "text": "2026年11月下旬の試合で、バイエルン・ミュンヘンのヨシュア・キミッヒが一発退場となりました。その理由は、相手選手のどこを引っ張ったためでしょうか？",
+      "options": [
+        "髪の毛",
+        "ユニフォームの襟",
+        "腕",
+        "耳"
+      ],
+      "answerIndex": 0,
+      "explanation": "キミッヒは相手選手と揉め合いになった際、相手の髪の毛を引っ張る行為に及びレッドカードを受けました。試合後には「本当に愚かな行為だった」と謝罪しています。",
+      "trivia": "サッカーの競技規則において、意図的に相手の髪を引っ張る行為は「乱暴な行為」とみなされ一発退場の対象となります。過去にもフェライニなどが相手の髪を引っ張って物議を醸したことがあります。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 11,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10023",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "bundesliga",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-world-player",
+      "tags": [
+        "バイエルン",
+        "コンラート・ライマー",
+        "負傷"
+      ],
+      "text": "2026年11月28日のハンブルガーSV戦で、バイエルン・ミュンヘンのMFコンラート・ライマーが負傷交代し、数ヶ月の長期離脱となりました。彼が負傷したのはどの部位でしょうか？",
+      "options": [
+        "右足首の腱（脱臼）",
+        "右膝前十字靭帯",
+        "左ハムストリング",
+        "左肩（脱臼）"
+      ],
+      "answerIndex": 0,
+      "explanation": "ライマーは後半から途中出場したものの、相手に足を踏まれて右足首の腱を脱臼し、手術のため数ヶ月の離脱を強いられることになりました。",
+      "trivia": "現在のバイエルンはハリー・ケインやムシアラなど主力の負傷離脱が相次いでおり、中盤やサイドバックをこなすライマーの離脱はチームにとってさらなる痛手となりました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 11,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10024",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "ligue1",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-world-player",
+      "tags": [
+        "パリ・サンジェルマン",
+        "ザイール＝エメリ",
+        "記録達成"
+      ],
+      "text": "2026年11月28日のロリアン戦で、パリ・サンジェルマンのMFウォーレン・ザイール＝エメリがクラブ最年少記録を更新しました。彼が達成したのは何の記録でしょうか？",
+      "options": [
+        "クラブ通算200試合出場",
+        "リーグ戦通算50ゴール",
+        "チャンピオンズリーグ通算10アシスト",
+        "クラブ通算100試合連続フル出場"
+      ],
+      "answerIndex": 0,
+      "explanation": "ザイール＝エメリは20歳265日という若さでクラブ通算200試合出場を達成し、これまでアドリアン・ラビオが持っていた23歳の記録を大幅に更新しました。",
+      "trivia": "2014年からPSGの下部組織で育った彼は、16歳151日という若さでトップチームデビューを果たしたクラブの至宝であり、フランス代表にも定着しています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 12,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10025",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-world-player",
+      "tags": [
+        "トッテナム",
+        "サヴィオ",
+        "負傷"
+      ],
+      "text": "2026年11月下旬、トッテナムのFWサヴィオが復帰戦で再び負傷し、年内の残り試合を欠場する可能性が報じられました。彼が痛めたのはどの部位でしょうか？",
+      "options": [
+        "ハムストリング",
+        "前十字靭帯",
+        "アキレス腱",
+        "ふくらはぎ"
+      ],
+      "answerIndex": 0,
+      "explanation": "サヴィオは復帰を果たした直後の試合でハムストリングを負傷してしまい、再び戦線を離脱することになりました。",
+      "trivia": "ハムストリングは太もも裏の筋肉群の総称で、急激なダッシュやストップを繰り返すサッカー選手にとって最も肉離れを起こしやすい部位の一つです。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10026",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-world-player",
+      "tags": [
+        "田中碧",
+        "リーズ",
+        "契約延長"
+      ],
+      "text": "2026年11月28日、イングランドのリーズ・ユナイテッドは日本代表MF田中碧との契約延長を発表しました。新たな契約期間はいつまでとなったでしょうか？",
+      "options": [
+        "2029年まで",
+        "2028年まで",
+        "2030年まで",
+        "2031年まで"
+      ],
+      "answerIndex": 0,
+      "explanation": "昨季はバックアッパーに降格した時期もあった田中碧ですが、実力でポジションを奪い返しプレミアリーグの舞台で主力として躍動。クラブと2029年までの新契約を締結しました。",
+      "trivia": "田中はクラブ公式のインタビューで「チームメイトやファンが支えてくれたので、リーズでサッカーをプレーするのが本当に楽しい」と充実感を語っています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10027",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "laliga",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-world-buzz",
+      "tags": [
+        "レアル・マドリード",
+        "ジュード・ベリンガム",
+        "退場",
+        "ラ・リーガ"
+      ],
+      "text": "2026年11月28日に行われたラ・リーガのアラベス戦で、レアル・マドリードは今季ホーム初黒星となる1-2の敗戦を喫しました。この試合の終盤、ペナルティエリア内でのシミュレーションにより2枚目のイエローカードを受けて退場となったイングランド代表選手は誰でしょう？",
+      "options": [
+        "ジュード・ベリンガム",
+        "トレント・アレクサンダー＝アーノルド",
+        "ブカヨ・サカ",
+        "フィル・フォーデン"
+      ],
+      "answerIndex": 0,
+      "explanation": "ジュード・ベリンガムは88分にペナルティエリア内で倒れて一度はPKを獲得したものの、VARの介入によって判定が覆り、シミュレーションと見なされて退場処分となりました。",
+      "trivia": "レアル・マドリードのモウリーニョ監督は判定に不満を爆発させ、「来季はこのレフェリーにクルトワが退場させられるだろう」と、過去の退場劇も引き合いに出して強烈な皮肉を残しました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10028",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-world-buzz",
+      "tags": [
+        "アーセナル",
+        "ミケル・アルテタ",
+        "プレミアリーグ",
+        "イエローカード"
+      ],
+      "text": "2026年11月29日に行われたプレミアリーグのマンチェスター・シティ戦で、判定への抗議からイエローカードを受け、次節のベンチ入り停止処分となってしまったアーセナルの監督は誰でしょう？",
+      "options": [
+        "ミケル・アルテタ",
+        "ジョゼップ・グアルディオラ",
+        "ウナイ・エメリ",
+        "カルロ・アンチェロッティ"
+      ],
+      "answerIndex": 0,
+      "explanation": "ミケル・アルテタ監督は試合序盤の判定に抗議して今季3枚目のイエローカードを受け、次節ブレントフォード戦で指揮を執ることができなくなりました。",
+      "trivia": "プレミアリーグの規定では、監督がイエローカードをシーズン累計3枚受けると、1試合のタッチライン進入禁止処分（ベンチ入り停止）となります。アルテタ監督は度々テクニカルエリアから出ることで注意を受けていました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10029",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "world",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-world-buzz",
+      "tags": [
+        "FIFA",
+        "田嶋幸三",
+        "会長選",
+        "日本サッカー協会"
+      ],
+      "text": "2026年11月25日、2027年3月に行われるFIFA（国際サッカー連盟）の会長選挙へ、日本人として初めて立候補することを表明した日本サッカー協会の名誉会長は誰でしょう？",
+      "options": [
+        "田嶋幸三",
+        "川淵三郎",
+        "宮本恒靖",
+        "大仁邦彌"
+      ],
+      "answerIndex": 0,
+      "explanation": "元日本サッカー協会会長であり、現在名誉会長を務める田嶋幸三氏が立候補を表明しました。現職のジャンニ・インファンティーノ会長らと争う見通しです。",
+      "trivia": "田嶋幸三氏は2016年から2024年まで日本サッカー協会の会長を務めました。日本人がFIFAの会長選に出馬するのは歴史上初めてのことであり、世界のサッカー界のガバナンス強化を公約として掲げています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-25",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10030",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "world",
+      "league": "bundesliga",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-world-buzz",
+      "tags": [
+        "ウニオン・ベルリン",
+        "監督解任",
+        "ブンデスリーガ"
+      ],
+      "text": "2026年11月28日、ブンデスリーガで開幕から17位と低迷し、公式戦13試合指揮しただけでマウロ・ルストリネッリ監督を解任したクラブはどこでしょう？",
+      "options": [
+        "ウニオン・ベルリン",
+        "ボーフム",
+        "マインツ",
+        "アウクスブルク"
+      ],
+      "answerIndex": 0,
+      "explanation": "ウニオン・ベルリンは今夏からスイス人のマウロ・ルストリネッリ監督を招聘しましたが、第11節のマインツ戦で逆転負けを喫してリーグ戦3連敗となり、解任を決断しました。",
+      "trivia": "ルストリネッリ氏は元スイス代表のFWで、U-21スイス代表監督などを歴任して今季からウニオン・ベルリンの監督に就任していました。自身初の国外挑戦でしたが、数ヶ月でのスピード解任となりました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 11,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    }
+  ]
+}

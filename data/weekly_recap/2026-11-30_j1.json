@@ -1,0 +1,1040 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-11-30T02:36:31Z",
+  "category": "match_recap",
+  "league_type": "j1",
+  "date": "2026-11-30",
+  "questions": [
+    {
+      "id": "w_00001",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "川崎フロンターレ",
+        "ガンバ大阪",
+        "J1"
+      ],
+      "text": "2026年11月29日に行われたJ1第17節、川崎フロンターレ対ガンバ大阪の試合結果として正しいものはどれですか？",
+      "options": [
+        "1-2でガンバ大阪の勝利",
+        "1-0で川崎フロンターレの勝利",
+        "0-0の引き分け",
+        "3-1でガンバ大阪の勝利"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年11月29日に行われたこの一戦は、アウェイのガンバ大阪が2-1で川崎フロンターレに勝利を収めました。",
+      "trivia": "両チームは過去にも数々の名勝負を繰り広げており、特に終盤戦での直接対決は白熱することが多いカードとしてサポーターに知られています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00002",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "京都サンガF.C.",
+        "セレッソ大阪",
+        "J1"
+      ],
+      "text": "2026年11月28日にサンガスタジアム by KYOCERAで行われたJ1第17節、京都サンガF.C.対セレッソ大阪の試合で、4-1と大勝したクラブはどちらですか？",
+      "options": [
+        "京都サンガF.C.",
+        "セレッソ大阪",
+        "引き分けのため勝者なし",
+        "両チーム反則負け"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年11月28日の試合では、ホームの京都サンガF.C.がセレッソ大阪から4得点を奪い、4-1で快勝しました。",
+      "trivia": "サンガスタジアム by KYOCERAは球技専用スタジアムでピッチとスタンドの距離が非常に近く、得点時のサポーターの熱狂がダイレクトに選手へ伝わります。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00003",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "FC町田ゼルビア",
+        "東京ヴェルディ",
+        "J1"
+      ],
+      "text": "2026年11月29日のJ1第17節、FC町田ゼルビア対東京ヴェルディの試合結果として正しいものはどれですか？",
+      "options": [
+        "4-1でFC町田ゼルビアの勝利",
+        "1-1の引き分け",
+        "2-0で東京ヴェルディの勝利",
+        "3-2で東京ヴェルディの勝利"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年11月29日に行われた一戦は、FC町田ゼルビアが4-1で東京ヴェルディを下し、ホームで勝ち点3を獲得しました。",
+      "trivia": "町田と東京Vの対戦は「東京クラシック」とも呼ばれ、同じ東京をホームタウンとするクラブ同士の絶対に負けられないダービーマッチとして盛り上がります。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00004",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "ヴィッセル神戸",
+        "ジェフユナイテッド千葉",
+        "J1"
+      ],
+      "text": "2026年11月28日に行われたJ1第17節、ヴィッセル神戸対ジェフユナイテッド千葉の試合はどちらが勝利しましたか？",
+      "options": [
+        "3-1でヴィッセル神戸",
+        "2-0でジェフユナイテッド千葉",
+        "1-1の引き分け",
+        "0-0の引き分け"
+      ],
+      "answerIndex": 0,
+      "explanation": "ノエビアスタジアム神戸で行われた2026年11月28日の試合は、ホームのヴィッセル神戸が3-1でジェフユナイテッド千葉に勝利しました。",
+      "trivia": "ヴィッセル神戸は本拠地「ノエビアスタジアム神戸」で高い勝率を誇り、サポーターの熱い後押しがホームゲームでの強さに繋がっています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00005",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "水戸ホーリーホック",
+        "V・ファーレン長崎",
+        "J1"
+      ],
+      "text": "2026年11月29日のJ1第17節、水戸ホーリーホック対V・ファーレン長崎の試合結果として正しいものはどれですか？",
+      "options": [
+        "1-0で水戸ホーリーホックの勝利",
+        "1-1の引き分け",
+        "2-1でV・ファーレン長崎の勝利",
+        "0-0の引き分け"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年11月29日の試合は、ホームの水戸ホーリーホックがV・ファーレン長崎を1-0の完封で破りました。",
+      "trivia": "この試合前まで、水戸と長崎の通算対戦成績は長崎が勝ち越していましたが、水戸がホームの意地を見せて見事な完封勝利を収めました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00006",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "清水エスパルス",
+        "浦和レッズ",
+        "スタジアム"
+      ],
+      "text": "2026年11月28日のJ1第17節、清水エスパルス対浦和レッズの試合は1-0で清水エスパルスが勝利しました。この試合が行われた会場はどこでしたか？",
+      "options": [
+        "アイスタ（IAIスタジアム日本平）",
+        "埼玉スタジアム2002",
+        "国立競技場",
+        "エコパスタジアム"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年11月28日の試合は清水のホームであるIAIスタジアム日本平（アイスタ）で行われ、15,460人の観客を集めました。",
+      "trivia": "IAIスタジアム日本平は、晴れた日には美しい富士山を望むことができ、日本有数の景観を持つスタジアムとして世界中のサッカーファンからも評価されています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00007",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "横浜F・マリノス",
+        "FC東京",
+        "J1"
+      ],
+      "text": "2026年11月29日に行われたJ1第17節、横浜F・マリノス対FC東京の試合結果はどうなりましたか？",
+      "options": [
+        "1-1の引き分け",
+        "2-1で横浜F・マリノスの勝利",
+        "1-0でFC東京の勝利",
+        "3-3の引き分け"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年11月29日に行われた対戦では、両チームともに勝ち点3を目指して一歩も譲らず、1-1のドロー決着となりました。",
+      "trivia": "横浜FMとFC東京はともにアタッキングフットボールを志向するスタイルを持ち味としており、彼らの対戦は攻守の切り替えが激しい好ゲームになりやすいです。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00008",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "ジェフユナイテッド千葉",
+        "名古屋グランパス",
+        "J1"
+      ],
+      "text": "2026年11月25日のJ1第16節で、名古屋グランパスを相手に1-2で逆転負けを喫したクラブはどこですか？",
+      "options": [
+        "ジェフユナイテッド千葉",
+        "浦和レッズ",
+        "FC東京",
+        "鹿島アントラーズ"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年11月25日の第16節で、ジェフユナイテッド千葉は先制したものの、名古屋グランパスに1-2で悔しい逆転負けを喫しました。",
+      "trivia": "同日行われた他の試合では、浦和レッズやFC東京がそれぞれ2-2の引き分けに終わるなど、各会場で接戦が続出した激しい節となりました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-25",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00009",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "鹿島アントラーズ",
+        "ファジアーノ岡山",
+        "J1"
+      ],
+      "text": "2026年11月28日に行われたJ1第17節、鹿島アントラーズ対ファジアーノ岡山の試合結果はどうなりましたか？",
+      "options": [
+        "1-1の引き分け",
+        "2-0で鹿島アントラーズの勝利",
+        "1-0でファジアーノ岡山の勝利",
+        "0-0の引き分け"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年11月28日に24,422人の大観衆を集めて行われたこの試合は、互いに意地を見せ1-1の引き分けに終わりました。",
+      "trivia": "ファジアーノ岡山は「子どもたちに夢を！」という理念を掲げており、Jリーグ屈指の強豪である鹿島アントラーズ相手に敵地で貴重な勝ち点1を手にしました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00010",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "名古屋グランパス",
+        "アビスパ福岡",
+        "J1"
+      ],
+      "text": "2026年11月29日に行われたJ1第17節で、アビスパ福岡を相手に1-0の完封勝利を収めたクラブはどこですか？",
+      "options": [
+        "名古屋グランパス",
+        "サガン鳥栖",
+        "サンフレッチェ広島",
+        "ガンバ大阪"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年11月29日の試合では、名古屋グランパスがアビスパ福岡を1-0で下し、見事な完封勝利を飾りました。",
+      "trivia": "名古屋グランパスは長年、堅守をベースにした戦い方を得意としており、1-0というスコア「ウノゼロ」での勝利は彼らの手堅い守備組織の賜物とも言えます。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00011",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "順位表",
+        "FC東京",
+        "J1"
+      ],
+      "text": "2026年11月29日に終了した明治安田J1リーグ第17節の時点で、首位を走っているクラブはどこでしょう？",
+      "options": [
+        "FC東京",
+        "柏レイソル",
+        "サンフレッチェ広島",
+        "FC町田ゼルビア"
+      ],
+      "answerIndex": 0,
+      "explanation": "第17節終了時点で、FC東京は17試合を消化して勝点37を獲得し、2位の柏レイソル（勝点34）を抑えて首位に立っています。",
+      "trivia": "FC東京は今季のリーグ戦でまだ1敗しかしておらず、第17節の横浜FM戦を引き分けたことで連続無敗記録を16試合に伸ばしました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 17,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00012",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "柏レイソル",
+        "上位対決",
+        "J1"
+      ],
+      "text": "2026年11月28日に行われた明治安田J1リーグ第17節で、上位対決となる「柏レイソル対サンフレッチェ広島」の試合が行われました。この試合に勝利し、暫定2位に浮上したクラブはどこでしょう？",
+      "options": [
+        "柏レイソル",
+        "サンフレッチェ広島",
+        "ヴィッセル神戸",
+        "FC町田ゼルビア"
+      ],
+      "answerIndex": 0,
+      "explanation": "サンフレッチェ広島に先制を許した柏レイソルでしたが、すぐに逆転し3-1で勝利。広島を抜いて暫定2位に浮上しました。",
+      "trivia": "この試合では、柏レイソルの山之内佑成がJ1初ゴールとなるダメ押し弾を決めて、チームの勝利を決定づけました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 17,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00013",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "京都サンガF.C.",
+        "ハットトリック",
+        "個人スタッツ"
+      ],
+      "text": "2026年11月28日の明治安田J1リーグ第17節・セレッソ大阪戦で、自身4度目となるハットトリックを達成し、京都サンガF.C.を4連勝に導いたブラジル人FWは誰でしょう？",
+      "options": [
+        "ラファエル・エリアス",
+        "マルコ・トゥーリオ",
+        "レオ・セアラ",
+        "チアゴ・サンタナ"
+      ],
+      "answerIndex": 0,
+      "explanation": "ラファエル・エリアスはセレッソ大阪との「関西ダービー」で自身4度目のハットトリックを達成し、京都の4-1の快勝に大きく貢献しました。",
+      "trivia": "ポポヴィッチ監督からは「チームで一番ハングリー」と称賛されており、この活躍で得点ランキングでもトップタイの2位に浮上しています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 17,
+        "matchDate": "2026-11-28",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00014",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "名古屋グランパス",
+        "試合結果",
+        "決勝ゴール"
+      ],
+      "text": "2026年11月29日に行われた明治安田J1リーグ第17節の名古屋グランパス対アビスパ福岡戦で、2試合連続となる決勝ゴールを挙げ、名古屋を連勝に導いた選手は誰でしょう？",
+      "options": [
+        "和泉竜司",
+        "木村勇大",
+        "甲田英將",
+        "山岸祐也"
+      ],
+      "answerIndex": 0,
+      "explanation": "後半9分（54分）、木村勇大からの折り返しを和泉竜司が右足で押し込み、これが決勝点となって名古屋が1-0で勝利しました。",
+      "trivia": "名古屋グランパスは決定機を作られながらもGKシュミット・ダニエルを中心に守り抜き、今シーズン初の完封勝利を達成しました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 17,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00015",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j2",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "カターレ富山",
+        "劇的ゴール",
+        "J2"
+      ],
+      "text": "2026年11月29日の明治安田J2リーグ第20節・湘南ベルマーレ戦において、後半アディショナルタイムに劇的な決勝ヘディングシュートを決めた、カターレ富山の平尾駿輝のポジションはどこでしょう？",
+      "options": [
+        "GK（ゴールキーパー）",
+        "DF（ディフェンダー）",
+        "MF（ミッドフィルダー）",
+        "FW（フォワード）"
+      ],
+      "answerIndex": 0,
+      "explanation": "0-0で迎えた最終盤のCKで、攻撃参加したGKの平尾駿輝がヘディングシュートを決め、カターレ富山が1-0で劇的な勝利を収めました。",
+      "trivia": "Jリーグにおいてゴールキーパーが流れの中やセットプレーから得点するのは非常に珍しく、サポーターやパブリックビューイングの会場は大熱狂に包まれました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00016",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "得点ランキング",
+        "鹿島アントラーズ",
+        "個人スタッツ"
+      ],
+      "text": "2026年11月29日の明治安田J1リーグ第17節終了時点で、13得点を挙げて得点ランキングの単独トップに立っている鹿島アントラーズの選手は誰でしょう？",
+      "options": [
+        "レオ・セアラ",
+        "鈴木優磨",
+        "チャヴリッチ",
+        "植田直通"
+      ],
+      "answerIndex": 0,
+      "explanation": "鹿島アントラーズのレオ・セアラが13得点でランキング首位を独走しています。2位には10得点で長倉幹樹（FC東京）らが続いています。",
+      "trivia": "レオ・セアラは過去のシーズンでも得点王争いの常連であり、今シーズンも高い決定力で上位をうかがう鹿島の攻撃陣を力強く牽引しています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 17,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00017",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "田中碧",
+        "リーズ",
+        "契約延長",
+        "日本代表"
+      ],
+      "text": "2026年11月28日、イングランドのリーズ・ユナイテッドは日本代表MF田中碧との契約延長を発表しました。新たな契約期間はいつまでとなっているでしょう？",
+      "options": [
+        "2029年まで",
+        "2027年まで",
+        "2028年まで",
+        "2030年まで"
+      ],
+      "answerIndex": 0,
+      "explanation": "リーズ・ユナイテッドは田中碧との契約を2029年まで延長したことを発表しました。2024年夏に加入した田中は、チームのプレミアリーグ昇格に大きく貢献するなど主力として活躍しています。",
+      "trivia": "ファンからは「まじですごい」「かっこよすぎる」など、彼の活躍やクラブへの貢献に対してSNS上で絶賛のコメントが多く寄せられました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00018",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j2",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "いわきFC",
+        "契約満了",
+        "J2リーグ"
+      ],
+      "text": "2026年11月30日、J2のいわきFCが契約満了により退団することを発表した、大韓民国出身の19歳のMFは誰でしょう？",
+      "options": [
+        "チョン・ソホ",
+        "パク・ジュンヨン",
+        "イ・サンミン",
+        "キム・ドンミン"
+      ],
+      "answerIndex": 0,
+      "explanation": "いわきFCは、韓国出身のMFチョン・ソホが2026年11月30日をもって契約満了となることを発表しました。今季のリーグカップや天皇杯には出場していましたが、J2リーグ戦の出場はありませんでした。",
+      "trivia": "チョン・ソホはクラブを通じ「いわきでの思い出を胸に、さらに素晴らしい選手になれるよう努力を続ける」と、前向きな感謝のコメントを残しています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00019",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "bundesliga",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "塩貝健人",
+        "ヴォルフスブルク",
+        "負傷",
+        "海外日本人選手"
+      ],
+      "text": "2026年11月21日の試合中に負傷し、所属するドイツのVfLヴォルフスブルクから「左ハムストリングに重度の筋損傷を負った」と発表された日本人FWは誰でしょう？",
+      "options": [
+        "塩貝健人",
+        "福田師王",
+        "上田綺世",
+        "浅野拓磨"
+      ],
+      "answerIndex": 0,
+      "explanation": "ヴォルフスブルクは2026年11月23日、ホルシュタイン・キール戦で負傷交代した塩貝健人が左太もも裏の重度な筋損傷であることを発表しました。復帰は2027年以降になるとみられています。",
+      "trivia": "塩貝は慶應義塾大学在学中に特別指定選手として横浜F・マリノスでプレーし、その後オランダでのプレーを経てドイツに渡った期待のスピードスターです。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00020",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "今井智基",
+        "現役引退",
+        "Jリーグ"
+      ],
+      "text": "大宮アルディージャや柏レイソルなどでプレーし、2026年11月29日に14年間のプロキャリアに終止符を打ち現役引退を発表したディフェンダーは誰でしょう？",
+      "options": [
+        "今井智基",
+        "菊池大介",
+        "渡部博文",
+        "大谷秀和"
+      ],
+      "answerIndex": 0,
+      "explanation": "大宮アルディージャでプロデビューし、柏レイソル、松本山雅FC、FC町田ゼルビア、そしてオーストラリアでもプレーした今井智基が、2026年11月29日に自身のSNS等を通じて現役引退を発表しました。",
+      "trivia": "今井は右サイドバックを中心にプレーし、豊富な運動量と対人守備の強さを武器に長年活躍しました。オーストラリアのウェスタン・ユナイテッドFCでは主力としてリーグ優勝も経験しています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00021",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "アデミウソン",
+        "移籍",
+        "元Jリーガー"
+      ],
+      "text": "かつて横浜F・マリノス、ガンバ大阪、FC町田ゼルビアに在籍し、約1年間無所属が続いていたFWアデミウソンが、2026年11月に加入することが決定したブラジルのクラブはどこでしょう？",
+      "options": [
+        "ヴィラ・ノヴァAC",
+        "オペラリオPR",
+        "シャペコエンセ",
+        "アヴァイFC"
+      ],
+      "answerIndex": 0,
+      "explanation": "Jリーグで長年活躍したアデミウソンは、2025年11月にブラジルのオペラリオPRを退団して以降フリーとなっていましたが、2026年11月にブラジル1部に復帰したヴィラ・ノヴァACへの加入が決定しました。",
+      "trivia": "アデミウソンはガンバ大阪時代にJ1で通算35ゴールを記録し、絶対的なストライカーとして活躍。その後は中国リーグでもタイトル獲得に貢献しました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00022",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j3",
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "FC大阪",
+        "J3",
+        "スタジアム",
+        "規約違反"
+      ],
+      "text": "2026年11月24日のJリーグ理事会で、J3のFC大阪がホームスタジアムである「東大阪市花園ラグビー場」について、Jリーグのある規約を満たせないことが確定したと報告されました。それはどのような規定でしょうか？",
+      "options": [
+        "ホームゲームの80％以上を開催すること",
+        "スタジアムの収容率を常に50%以上にすること",
+        "照明の明るさを一定基準以上に保つこと",
+        "スタジアムの天然芝を年間通して維持すること"
+      ],
+      "answerIndex": 0,
+      "explanation": "FC大阪は2026-27シーズンのホームゲームのうち、すでに4試合を花園以外で開催することが決定しており、規定の「80%以上開催」という条件を満たせなくなったため、Jリーグによる懲罰が検討されています。",
+      "trivia": "花園ラグビー場はラグビーとサッカーで芝丈の基準が異なり、天然芝の管理と両立が非常に難しいという大きな課題を抱えていました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00023",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j2",
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "ヴァンフォーレ甲府",
+        "J2",
+        "監督交代",
+        "渋谷洋樹",
+        "内田一夫"
+      ],
+      "text": "2026年11月24日、J2で最下位に低迷するヴァンフォーレ甲府は監督交代を発表し、内田一夫氏が新監督に就任しました。では、退任した前監督は誰でしょうか？",
+      "options": [
+        "渋谷洋樹",
+        "篠田善之",
+        "吉田達磨",
+        "伊藤彰"
+      ],
+      "answerIndex": 0,
+      "explanation": "ヴァンフォーレ甲府はJ1昇格を目標にスタートしたものの成績不振に陥り、18節終了時点で最下位に沈んだため、渋谷洋樹監督との契約を解除しました。",
+      "trivia": "後任の内田一夫新監督は2010年にも甲府の監督を務めており、当時はチームをJ1昇格に導いた実績を持っています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00024",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "FC東京",
+        "横浜F・マリノス",
+        "J1",
+        "仲川輝人"
+      ],
+      "text": "2026年11月29日に行われたJ1第17節、首位のFC東京はアウェイで横浜F・マリノスと対戦し1-1で引き分けました。この試合でFC東京の同点ゴールを決めた、横浜FMが「古巣」にあたる選手は誰でしょうか？",
+      "options": [
+        "仲川輝人",
+        "遠藤渓太",
+        "渡辺皓太",
+        "小池龍太"
+      ],
+      "answerIndex": 0,
+      "explanation": "前半13分に横浜FMの二田理央が先制しましたが、前半36分にFC東京の仲川輝人が古巣相手に同点ゴールを決め、試合は1-1の引き分けに終わりました。",
+      "trivia": "仲川輝人は2019年に横浜F・マリノスでプレーし、クラブのJ1優勝に貢献するとともに得点王とMVPをダブル受賞した経験を持っています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 17,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00025",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "FC町田ゼルビア",
+        "今井智基",
+        "現役引退"
+      ],
+      "text": "2026年11月末、10年以上にわたるプロ生活からの引退を発表した元DFの今井智基。大宮や柏などでプレーし海外経験も持つ彼が、最後に所属したJリーグのクラブはどこでしょうか？",
+      "options": [
+        "FC町田ゼルビア",
+        "松本山雅FC",
+        "東京ヴェルディ",
+        "水戸ホーリーホック"
+      ],
+      "answerIndex": 0,
+      "explanation": "今井智基は2025年9月に約5年半ぶりにJリーグ（FC町田ゼルビア）へ復帰しましたが、2026年7月に契約満了となっており、11月末に現役引退を正式に発表しました。",
+      "trivia": "今井はオーストラリアのウェスタン・ユナイテッドFCで主力として活躍し、2021-22シーズンにはAリーグ・メン初優勝にも大きく貢献しました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00026",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "Jリーグ",
+        "ジェフユナイテッド市原・千葉",
+        "ブルーアーカイブ",
+        "コラボ"
+      ],
+      "text": "2026-27シーズンのJリーグでは人気アプリゲーム「ブルーアーカイブ」とのコラボ企画が実施され、2026年11月25日のJ1第16節「ジェフユナイテッド市原・千葉 vs 名古屋グランパス」でもイベントが開催されました。この試合が行われた千葉のホームスタジアムはどこでしょうか？",
+      "options": [
+        "フクダ電子アリーナ",
+        "三協フロンテア柏スタジアム",
+        "ＺＯＺＯマリンスタジアム",
+        "昭和電工ドーム大分"
+      ],
+      "answerIndex": 0,
+      "explanation": "11月25日にフクダ電子アリーナで開催された千葉vs名古屋の試合では、ブルーアーカイブのコラボイベントとしてバナー展示やスタジアムビジョンでの映像放映などが行われました。",
+      "trivia": "このコラボ企画では、ブルーアーカイブの20名のキャラクター（生徒）がJ1全20クラブの「応援生徒」にそれぞれ就任し、シーズンを盛り上げています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 16,
+        "matchDate": "2026-11-25",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00027",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "FC東京",
+        "サンフレッチェ広島",
+        "J1",
+        "記録"
+      ],
+      "text": "2026年11月25日のJ1第16節で、FC東京が続けていた「J1連続無失点記録」が951分でストップしました。この記録を止める先制ゴールを決めた対戦相手のクラブはどれでしょうか？",
+      "options": [
+        "サンフレッチェ広島",
+        "名古屋グランパス",
+        "横浜F・マリノス",
+        "鹿島アントラーズ"
+      ],
+      "answerIndex": 0,
+      "explanation": "FC東京はサンフレッチェ広島の鮎川峻に前半15分に先制ゴールを許し、11試合ぶりの失点となりました。記録はストップしましたが、試合は2-2のドローに持ち込みクラブ新記録の15戦無敗を達成しています。",
+      "trivia": "それまでのJ1連続無失点記録は、2021年に名古屋グランパスが樹立した「823分」でした。FC東京はこれを大幅に更新する大記録を打ち立てました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 16,
+        "matchDate": "2026-11-25",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00028",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j3",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "FC大阪",
+        "Jリーグ",
+        "クラブライセンス",
+        "ホームスタジアム"
+      ],
+      "text": "2026年11月下旬、J3のFC大阪がJリーグの規約違反により来季のライセンス不交付や昇格見送りの危機にあると報じられました。その原因となっている規約とは「ホームゲームの〇〇％以上をホームスタジアムで開催する」というものですが、この「〇〇」に入る数字はいくつでしょうか？",
+      "options": [
+        "80%",
+        "60%",
+        "70%",
+        "90%"
+      ],
+      "answerIndex": 0,
+      "explanation": "Jリーグ規約ではホームゲームの80％以上をホームスタジアムで開催するよう定めていますが、FC大阪は本拠地である花園ラグビー場での開催割合がこれを満たせないことが確定し、大きな問題となっています。",
+      "trivia": "FC大阪は2025年シーズンのJ2昇格プレーオフの際もスタジアムが確保できず、遠く離れた鳥取県のスタジアムでホームゲームを開催していました。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00029",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j2",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "カターレ富山",
+        "湘南ベルマーレ",
+        "J2",
+        "ゴールキーパー"
+      ],
+      "text": "2026年11月29日に行われたJ2第20節の湘南ベルマーレvsカターレ富山戦で、後半アディショナルタイム（90+6分）にコーナーキックからヘディングで劇的な決勝ゴールを決めた、富山のゴールキーパーは誰でしょうか？",
+      "options": [
+        "平尾駿輝",
+        "松永成立",
+        "山岸範宏",
+        "土井康平"
+      ],
+      "answerIndex": 0,
+      "explanation": "スコアレスで迎えた後半ATのラストプレーで、カターレ富山のGK平尾駿輝（ひらお としき）が前線へ上がり、見事なヘディングシュートを叩き込んで1-0の劇的勝利をもたらしました。",
+      "trivia": "Jリーグ公式戦においてゴールキーパーがゴールを決めたのは史上11人目です。不正解の松永、山岸、土井も過去に劇的なゴールを記録したことのあるGKたちです。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-11-29",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00030",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "横浜F・マリノス",
+        "アビスパ福岡",
+        "J1",
+        "遠野大弥"
+      ],
+      "text": "2026年11月25日のJ1第16節・アビスパ福岡vs横浜F・マリノス戦で、横浜FMは後半アディショナルタイムに2点を奪い逆転勝利を収めました。90+5分に強烈な右足ミドルシュートで決勝弾を決めた選手は誰でしょうか？",
+      "options": [
+        "遠野大弥",
+        "二田理央",
+        "喜田拓也",
+        "宮市亮"
+      ],
+      "answerIndex": 0,
+      "explanation": "0-1とリードされた横浜FMは、90+1分に二田理央が同点ゴールを挙げると、直後の90+5分には喜田拓也からのパスを受けた遠野大弥が右足のミドルシュートを沈め、劇的な逆転勝利を飾りました。",
+      "trivia": "遠野大弥はこの試合で同点ゴールのクロスも供給しており、1ゴール1アシストの大活躍でした。チームもこれで12戦負けなしと好調を維持しています。",
+      "referenceDate": "2026-11-30",
+      "weeklyMeta": {
+        "matchweek": 16,
+        "matchDate": "2026-11-25",
+        "publishDate": "2026-11-30",
+        "expiryDate": "2026-12-07",
+        "season": "2026-27"
+      }
+    }
+  ]
+}
