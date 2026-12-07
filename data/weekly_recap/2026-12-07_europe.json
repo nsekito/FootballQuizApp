@@ -1,0 +1,1049 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-07T02:27:29Z",
+  "category": "match_recap",
+  "league_type": "europe",
+  "date": "2026-12-07",
+  "questions": [
+    {
+      "id": "w_10001",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "プレミアリーグ",
+        "アーセナル",
+        "トッテナム",
+        "試合結果",
+        "ダービー"
+      ],
+      "text": "2026年12月6日に行われたプレミアリーグ第15節、ノースロンドン・ダービー（トッテナム vs アーセナル）の試合結果はどうなった？",
+      "options": [
+        "1-1の引き分け",
+        "アーセナルが2-0で勝利",
+        "トッテナムが2-1で勝利",
+        "スコアレスドロー"
+      ],
+      "answerIndex": 0,
+      "explanation": "トッテナムが先制しましたが、アーセナルは74分にガブリエウのヘディングシュートで同点に追いつき、1-1の引き分けに終わりました。",
+      "trivia": "アーセナルはこの試合を引き分けたものの、直近のリーグ戦では首位をキープしています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 15,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10002",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "laliga",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "ラ・リーガ",
+        "バルセロナ",
+        "ハフィーニャ",
+        "試合結果"
+      ],
+      "text": "2026年12月5日のラ・リーガ第15節セルタ戦で4-1と快勝したバルセロナ。この試合で2得点を挙げ、クラブ通算100得点を達成した選手は誰？",
+      "options": [
+        "ハフィーニャ",
+        "ペドリ",
+        "ガビ",
+        "ロベルト・レヴァンドフスキ"
+      ],
+      "answerIndex": 0,
+      "explanation": "後半から途中出場したハフィーニャが2ゴールを挙げ、バルセロナでのクラブ通算100得点を達成しました。なお、先制点はガビが決めています。",
+      "trivia": "バルセロナはこの試合、エースのラミン・ヤマルが負傷欠場していましたが、攻撃陣が爆発し公式戦8連勝を飾りました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 15,
+        "matchDate": "2026-12-05",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10003",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "laliga",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "ラ・リーガ",
+        "アトレティコ・マドリー",
+        "レアル・ベティス",
+        "試合結果"
+      ],
+      "text": "2026年12月6日に行われたラ・リーガ第15節、アトレティコ・マドリー vs レアル・ベティスの上位対決は、両チーム合わせて11ゴールが生まれる壮絶な試合となりました。この試合の勝者は？",
+      "options": [
+        "レアル・ベティス",
+        "アトレティコ・マドリー",
+        "引き分け",
+        "試合は延期された"
+      ],
+      "answerIndex": 0,
+      "explanation": "6-5という壮絶な打ち合いの末、90+10分にアブデ・エザルズリがこの日2点目となる劇的な決勝ゴールを決め、レアル・ベティスが勝利しました。",
+      "trivia": "ベティスの公式SNSは試合後に「優勝したみたい」と言われるほどの熱狂ぶりを見せ、サポーターも歓喜に沸きました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 15,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10004",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "プレミアリーグ",
+        "チェルシー",
+        "リバプール",
+        "試合結果"
+      ],
+      "text": "2026年12月5日に行われたプレミアリーグ第15節、チェルシー vs リバプールの試合結果はどうなった？",
+      "options": [
+        "チェルシーが3-0で勝利",
+        "リバプールが2-0で勝利",
+        "1-1の引き分け",
+        "チェルシーが1-0で勝利"
+      ],
+      "answerIndex": 0,
+      "explanation": "モイセス・カイセドらのゴールにより、チェルシーが3-0で快勝しました。リバプールは退場者を出し、数的不利での戦いを強いられました。",
+      "trivia": "チェルシーはこの試合の勝利でリーグ戦の順位を上げ、過密日程の12月に向けて大きな弾みをつけました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 15,
+        "matchDate": "2026-12-05",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10005",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "seriea",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "セリエA",
+        "ミラン",
+        "試合結果",
+        "パルマ"
+      ],
+      "text": "2026年12月6日のセリエA第14節ミラン vs パルマ（1-0）で、83分に鮮やかなオーバーヘッドキックで決勝ゴールを決めたミランの選手は誰？",
+      "options": [
+        "アルドン・ヤシャリ",
+        "クリスチャン・プリシッチ",
+        "ゴンサロ・ラモス",
+        "ディエゴ・モレイラ"
+      ],
+      "answerIndex": 0,
+      "explanation": "攻めあぐねていたミランでしたが、途中出場のスイス人MFアルドン・ヤシャリが83分に豪快なオーバーヘッドキックを決めて勝利を収めました。",
+      "trivia": "この勝利でミランはリーグ戦5連勝を達成し、首位ラツィオとの勝ち点差を3に縮めて優勝争いに絡んでいます。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 14,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10006",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "bundesliga",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "ブンデスリーガ",
+        "マインツ",
+        "ライプツィヒ",
+        "試合結果"
+      ],
+      "text": "2026年12月5日のブンデスリーガ第12節、マインツが敵地でライプツィヒに3-1で勝利しました。1-1で迎えた82分に貴重な勝ち越しゴールを挙げた選手は誰？",
+      "options": [
+        "イ・ジェソン",
+        "佐野海舟",
+        "フィリップ・ティーツ",
+        "ヨナタン・ブルカルト"
+      ],
+      "answerIndex": 0,
+      "explanation": "1-1の同点で迎えた82分、途中出場の韓国代表MFイ・ジェソンがこぼれ球を押し込み、マインツに勝ち越し点をもたらしました。",
+      "trivia": "この試合でフル出場したマインツの佐野海舟は、中盤でのボール奪取やチャンスメイクで躍動し、現地紙から高評価を獲得しました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 12,
+        "matchDate": "2026-12-05",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10007",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "プレミアリーグ",
+        "サンダーランド",
+        "ニューカッスル",
+        "ダービー"
+      ],
+      "text": "2026年12月6日に行われたプレミアリーグの「タイン・ウェア・ダービー」、ニューカッスル vs サンダーランドの試合結果はどうなった？",
+      "options": [
+        "サンダーランドが1-0で勝利",
+        "ニューカッスルが2-0で勝利",
+        "2-2の引き分け",
+        "ニューカッスルが1-0で勝利"
+      ],
+      "answerIndex": 0,
+      "explanation": "前半アディショナルタイムにサンダーランドがPKで先制し、ニューカッスルは退場者を出したことも響き、そのまま1-0でサンダーランドが逃げ切りました。",
+      "trivia": "タイン・ウェア・ダービーはイングランド北東部の激しいライバル関係として知られており、この勝利はサンダーランドにとって非常に大きな意味を持ちます。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 15,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10008",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "プレミアリーグ",
+        "リーズ",
+        "イプスウィッチ",
+        "試合結果"
+      ],
+      "text": "2026年12月5日に行われたプレミアリーグ第15節、田中碧が所属するリーズはイプスウィッチに2-1で勝利しました。後半アディショナルタイムに劇的な決勝ゴールを決めたリーズのFWは誰？",
+      "options": [
+        "ドミニク・カルバート＝ルーウィン",
+        "ウィルフリード・ニョント",
+        "ダン・ジェームズ",
+        "ブレンデン・アーロンソン"
+      ],
+      "answerIndex": 0,
+      "explanation": "ドミニク・カルバート＝ルーウィンがこの試合2点目となる決勝ゴールを後半90+1分に決め、リーズが劇的勝利を収めました。",
+      "trivia": "決勝ゴールの直後、田中碧がカルバート＝ルーウィンに全力で飛びつく姿がリーズ公式SNSで紹介され、ファンの間で話題になりました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 15,
+        "matchDate": "2026-12-05",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10009",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "world",
+      "league": "laliga",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "ラ・リーガ",
+        "レアル・マドリー",
+        "アスレティック・ビルバオ",
+        "VAR"
+      ],
+      "text": "2026年12月6日のラ・リーガ第15節アスレティック・ビルバオ戦（1-1）で、前半33分に一発退場となったレアル・マドリーの選手は誰？",
+      "options": [
+        "オーレリアン・チュアメニ",
+        "エドゥアルド・カマヴィンガ",
+        "フェデリコ・バルベルデ",
+        "アントニオ・リュディガー"
+      ],
+      "answerIndex": 0,
+      "explanation": "チュアメニが足首へのハードなタックルで、VAR介入の末に一発退場となりました。モウリーニョ監督は別の試合でのVAR判定との一貫性のなさに苦言を呈しました。",
+      "trivia": "16試合消化時点で首位バルセロナと勝ち点8差となり、レアル・マドリーは過去の歴史を見ても極めて厳しい優勝争いを強いられています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 15,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10010",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "world",
+      "league": "laliga",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-world-match",
+      "tags": [
+        "ラ・リーガ",
+        "レアル・ソシエダ",
+        "ビジャレアル",
+        "連敗"
+      ],
+      "text": "2026年12月6日に行われたラ・リーガ第15節、レアル・ソシエダはビジャレアルに1-3で敗れました。この敗戦により、レアル・ソシエダは公式戦で何連敗となりましたか？",
+      "options": [
+        "5連敗",
+        "3連敗",
+        "4連敗",
+        "6連敗"
+      ],
+      "answerIndex": 0,
+      "explanation": "レアル・ソシエダはビジャレアルに敗れ、これで公式戦5連敗という苦しい状況に陥っています。この試合で久保建英は出番がありませんでした。",
+      "trivia": "レアル・ソシエダは前節もホームでレアル・マドリーに0-4で大敗しており、マタラッツォ監督体制で立て直しが急務となっています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 15,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10011",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "laliga",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-world-standings",
+      "tags": [
+        "ラ・リーガ",
+        "バルセロナ",
+        "アトレティコ・マドリード",
+        "順位"
+      ],
+      "text": "2026年12月上旬に行われたラ・リーガの首位・バルセロナと2位・アトレティコ・マドリードによる直接対決は、どちらのチームが勝利したでしょう？",
+      "options": [
+        "バルセロナ",
+        "アトレティコ・マドリード",
+        "引き分け",
+        "試合延期"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年12月の首位攻防戦は、ラフィーニャのPKとラミン・ヤマルのゴールによりバルセロナが2-1でアトレティコ・マドリードを下しました。",
+      "trivia": "バルセロナは現在ラ・リーガで好調を維持しており、2位アトレティコとの勝ち点差を広げて首位固めを進めています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-12-03",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10012",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-world-standings",
+      "tags": [
+        "プレミアリーグ",
+        "マンチェスター・ユナイテッド",
+        "ルーク・ショー",
+        "順位"
+      ],
+      "text": "2026年12月上旬の時点でプレミアリーグ最下位に沈んでおり、DFのルーク・ショーが「この順位にいるべきではない」と危機感を露わにした名門クラブはどこでしょう？",
+      "options": [
+        "マンチェスター・ユナイテッド",
+        "チェルシー",
+        "トッテナム・ホットスパー",
+        "アストン・ヴィラ"
+      ],
+      "answerIndex": 0,
+      "explanation": "マンチェスター・ユナイテッドは2026-27シーズンのプレミアリーグで極度の不振に陥っており、12月上旬時点でリーグ最下位に沈んでいます。",
+      "trivia": "かつてプレミアリーグを幾度となく制覇したマンチェスター・ユナイテッドですが、今季は開幕からわずか1勝しか挙げられておらず、クラブ史上稀に見る苦境に立たされています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10013",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "seriea",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-world-standings",
+      "tags": [
+        "セリエA",
+        "インテル",
+        "フロジノーネ",
+        "スタッツ"
+      ],
+      "text": "2026年12月5日に行われたセリエA第14節で、昨季王者のインテルが前半だけで4失点を喫し、最終的に4-4で引き分けた相手である昇格組のクラブはどこでしょう？",
+      "options": [
+        "フロジノーネ",
+        "コモ",
+        "モンツァ",
+        "ヴェネツィア"
+      ],
+      "answerIndex": 0,
+      "explanation": "インテルは敵地で昇格組のフロジノーネと対戦し、前半だけで4失点を許しましたが、後半の猛攻でなんとか4-4の引き分けに持ち込みました。",
+      "trivia": "データサイト『Opta』によると、インテルが昇格組のクラブを相手に前半だけで4失点を喫したのは、クラブ史上初めての出来事でした。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 14,
+        "matchDate": "2026-12-05",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10014",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "laliga",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-world-standings",
+      "tags": [
+        "ラ・リーガ",
+        "レアル・マドリード",
+        "キリアン・エムバペ",
+        "スタッツ"
+      ],
+      "text": "2026年12月上旬時点で、レアル・マドリードのキリアン・エムバペはチームトップの14ゴールを挙げていますが、同時に彼がラ・リーガ最多の数字を記録しているスタッツは何でしょう？",
+      "options": [
+        "オフサイド数",
+        "イエローカード数",
+        "パスミス数",
+        "ファウル数"
+      ],
+      "answerIndex": 0,
+      "explanation": "キリアン・エムバペは今季ラ・リーガで多くのゴールを量産している一方で、オフサイド数も16回でリーグ単独トップとなっています。",
+      "trivia": "スピードを生かした裏への抜け出しが最大の武器であるエムバペですが、守備側の最終ラインとの駆け引きの中でオフサイドの網にかかることも多く、プレースタイルを象徴するデータとなっています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10015",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "world",
+      "league": "bundesliga",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-world-standings",
+      "tags": [
+        "ブンデスリーガ",
+        "ボルシア・ドルトムント",
+        "バイエル・レバークーゼン",
+        "順位"
+      ],
+      "text": "2026年12月上旬時点のブンデスリーガで首位を走るボルシア・ドルトムントに、1-2で今季初黒星をつけたクラブはどこでしょう？",
+      "options": [
+        "バイエル・レバークーゼン",
+        "バイエルン・ミュンヘン",
+        "RBライプツィヒ",
+        "シュトゥットガルト"
+      ],
+      "answerIndex": 0,
+      "explanation": "首位のボルシア・ドルトムントはバイエル・レバークーゼンに1-2で敗れ、今季のブンデスリーガで初めての黒星を喫しました。",
+      "trivia": "この結果により、ブンデスリーガは上位5クラブが勝ち点差わずか「2」の中にひしめき合う、近年稀に見る大混戦の優勝争いとなっています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10016",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-world-standings",
+      "tags": [
+        "プレミアリーグ",
+        "アーセナル",
+        "順位",
+        "スタッツ"
+      ],
+      "text": "2026年12月上旬時点のプレミアリーグで首位を走っており、データサイト『COPA』のAIによる今シーズンの優勝予想で70%以上の確率を算出されたクラブはどこでしょう？",
+      "options": [
+        "アーセナル",
+        "マンチェスター・シティ",
+        "リヴァプール",
+        "チェルシー"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年12月6日更新の『COPA』のAIシミュレーションでは、現在首位を走るアーセナルの優勝確率が74%と圧倒的な数字を弾き出しています。",
+      "trivia": "同AIの予想では、昨季までの覇者であるマンチェスター・シティの優勝確率は12%にとどまっており、アーセナルが覇権を握る可能性が高いと分析されています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10017",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "ligue1",
+      "team": null,
+      "teamId": null,
+      "category": "海外日本人選手",
+      "categoryId": "weekly-world-japanese",
+      "tags": [
+        "中村敬斗",
+        "リヨン",
+        "リーグ・アン",
+        "アシスト"
+      ],
+      "text": "2026年12月6日に行われたリーグ・アン第13節のトロワ戦で、リヨンに所属する中村敬斗はどのような活躍を見せましたか？",
+      "options": [
+        "今季リーグ戦初アシストを記録した",
+        "今季リーグ戦初ゴールを決めた",
+        "ハットトリックを達成した",
+        "直接フリーキックから得点した"
+      ],
+      "answerIndex": 0,
+      "explanation": "左ウイングで先発出場した中村敬斗は、後半4分に右クロスへファーサイドで合わせる形から今季リーグ戦初アシストを記録し、チームの2-1での勝利に大きく貢献しました。",
+      "trivia": "2026年にスタッド・ランスから名門リヨンへ移籍した中村は、前節のモナコ戦での今季リーグ戦初ゴールに続き、2試合連続で得点に絡む活躍を見せています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 13,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10018",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "ligue1",
+      "team": null,
+      "teamId": null,
+      "category": "海外日本人選手",
+      "categoryId": "weekly-world-japanese",
+      "tags": [
+        "南野拓実",
+        "モナコ",
+        "リーグ・アン",
+        "記録達成"
+      ],
+      "text": "2026年12月に、モナコに所属する南野拓実が達成したリーグ・アンでの大きな記録はどれでしょう？",
+      "options": [
+        "通算100試合出場",
+        "通算50ゴール",
+        "通算50アシスト",
+        "通算200試合出場"
+      ],
+      "answerIndex": 0,
+      "explanation": "モナコで主力として活躍する南野拓実は、リーグ・アン通算100試合出場という節目を達成しました。モナコの指揮官からも「他の選手とは一線を画す存在」と絶賛されています。",
+      "trivia": "南野は昨年12月に負った前十字靭帯断裂の大ケガから見事に復活し、今季はチャンピオンズリーグでも得点を挙げるなど力強いパフォーマンスを見せています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10019",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "laliga",
+      "team": null,
+      "teamId": null,
+      "category": "海外日本人選手",
+      "categoryId": "weekly-world-japanese",
+      "tags": [
+        "久保建英",
+        "レアル・ソシエダ",
+        "ラ・リーガ"
+      ],
+      "text": "2026年12月5日に行われたラ・リーガ第15節のビジャレアル戦で、レアル・ソシエダに所属する久保建英の出場状況はどうでしたか？",
+      "options": [
+        "ベンチ入りしたが出場なし",
+        "先発してフル出場した",
+        "後半途中から出場した",
+        "先発して前半で交代した"
+      ],
+      "answerIndex": 0,
+      "explanation": "ソシエダのマタラッツォ監督はチームの流れを変えるため、前節に続き久保をベンチスタートとしました。ビハインドの展開になっても起用されず、久保は2試合連続で出番なし（不出場）に終わりました。",
+      "trivia": "レアル・ソシエダはこの試合で1-3で敗れ、公式戦5連敗と非常に苦しい状況が続いています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 15,
+        "matchDate": "2026-12-05",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10020",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "海外日本人選手",
+      "categoryId": "weekly-world-japanese",
+      "tags": [
+        "三笘薫",
+        "ブライトン",
+        "プレミアリーグ",
+        "負傷"
+      ],
+      "text": "2026年12月現在、ブライトンに所属する三笘薫の今シーズンの公式戦の出場状況として正しいものはどれでしょう？",
+      "options": [
+        "ケガの影響でいまだに出場ゼロ",
+        "全試合に先発フル出場している",
+        "途中出場のみでプレーしている",
+        "すでに今季5ゴールを挙げている"
+      ],
+      "answerIndex": 0,
+      "explanation": "三笘薫は5月にハムストリングの手術を受けた影響が長引いており、12月に入ってもまだ今シーズンのデビューを飾れていません。",
+      "trivia": "ブライトンのヒュルツェラー監督は、復帰に向けてリハビリ中に「小さな問題が生じているが心配することはない」と述べ、復帰には慎重な姿勢を示しています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10021",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "海外日本人選手",
+      "categoryId": "weekly-world-japanese",
+      "tags": [
+        "遠藤航",
+        "リヴァプール",
+        "プレミアリーグ"
+      ],
+      "text": "2026年12月5日に行われたプレミアリーグのチェルシー対リヴァプール戦で、リヴァプールに所属する遠藤航はどのような扱いを受けましたか？",
+      "options": [
+        "メンバー外（ベンチ外）となった",
+        "先発フル出場した",
+        "後半途中から出場した",
+        "ベンチ入りしたが出場しなかった"
+      ],
+      "answerIndex": 0,
+      "explanation": "今季ここまでリーグ戦での出場時間がない遠藤航は、このチェルシー戦でもメンバー外となりました。試合はチェルシーが3-0でリヴァプールに完勝しています。",
+      "trivia": "遠藤は現在イラオラ監督の構想から外れており、長期的な起用の見込みがないことが明言されるなど、今後の移籍先に関する噂が飛び交っています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-12-05",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10022",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "laliga",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-world-player",
+      "tags": [
+        "ラ・リーガ",
+        "バルセロナ",
+        "負傷"
+      ],
+      "text": "2026年12月2日に行われたアトレティコ・マドリード戦でゴールを挙げたものの負傷交代し、年内の残り試合を欠場することになったバルセロナの選手は誰でしょう？",
+      "options": [
+        "ラミン・ヤマル",
+        "ペドリ",
+        "ハフィーニャ",
+        "ダニ・オルモ"
+      ],
+      "answerIndex": 0,
+      "explanation": "ラミン・ヤマルは2-1で勝利したアトレティコ・マドリード戦で得点とPK獲得の活躍を見せましたが、後半に右ハムストリングを負傷し、年内の試合を欠場することが発表されました。",
+      "trivia": "バルセロナは彼が負傷で欠場した試合で苦戦を強いられることが多く、19歳ながらすでにチームの勝敗を左右する大黒柱となっています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-12-02",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10023",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-world-player",
+      "tags": [
+        "CAF",
+        "表彰",
+        "モロッコ代表"
+      ],
+      "text": "2026年12月2日、アフリカサッカー連盟（CAF）の男子年間最優秀選手賞を前年に続き2年連続で受賞した、パリ・サンジェルマンに所属するモロッコ代表DFは誰でしょう？",
+      "options": [
+        "アクラフ・ハキミ",
+        "ブラヒム・ディアス",
+        "モハメド・サラー",
+        "ヴィクター・オシムヘン"
+      ],
+      "answerIndex": 0,
+      "explanation": "アクラフ・ハキミはパリ・サンジェルマンでの活躍やモロッコ代表での見事なパフォーマンスが評価され、2026年もCAF男子年間最優秀選手賞（CAF Men's Player of the Year）に輝きました。",
+      "trivia": "授賞式はナイジェリアのラゴスで開催され、ハキミの受賞と同時にモロッコ代表も「最優秀代表チーム賞」に選出されるなど、モロッコ勢の躍進が光りました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10024",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-world-player",
+      "tags": [
+        "プレミアリーグ",
+        "トッテナム",
+        "ゴール"
+      ],
+      "text": "2026年12月6日に行われたプレミアリーグのノースロンドンダービー（トッテナム対アーセナル）で、トッテナムに見事なバイシクルキックで先制点をもたらした選手は誰でしょう？",
+      "options": [
+        "モハメド・クドゥス",
+        "ドミニク・ソランケ",
+        "ブレナン・ジョンソン",
+        "ジェームズ・マディソン"
+      ],
+      "answerIndex": 0,
+      "explanation": "12月6日のアーセナル戦で、トッテナムのモハメド・クドゥスは圧巻のバイシクルキックで先制ゴールを挙げました。試合はその後ガブリエルのゴールでアーセナルが追いつき、1-1の引き分けに終わっています。",
+      "trivia": "クドゥスはアヤックスやウェストハムでの活躍を経てトッテナムに加入し、持ち前の高い身体能力とシュートセンスでプレミアリーグ屈指のアタッカーとして存在感を放っています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10025",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "laliga",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-world-player",
+      "tags": [
+        "ラ・リーガ",
+        "レアル・マドリード",
+        "ゴール"
+      ],
+      "text": "2026年12月6日のラ・リーガ、アスレティック・ビルバオ対レアル・マドリード戦で、退場者を出して10人となったレアル・マドリードを救う貴重な同点ゴールを決めたDFは誰でしょう？",
+      "options": [
+        "ディーン・フイセン",
+        "アントニオ・リュディガー",
+        "エデル・ミリトン",
+        "ダビド・アラバ"
+      ],
+      "answerIndex": 0,
+      "explanation": "レアル・マドリードは前半にオーレリアン・チュアメニが退場して数的不利となりましたが、後半にDFのディーン・フイセンが同点ゴールを決め、敵地サン・マメスで1-1の引き分けに持ち込みました。",
+      "trivia": "ディーン・フイセンはユベントスやローマで実績を積んだ長身のオランダ出身DFで、ボールを運ぶ技術やセットプレーでの強さを武器にしています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10026",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "world",
+      "league": "seriea",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-world-player",
+      "tags": [
+        "セリエA",
+        "ユベントス",
+        "負傷"
+      ],
+      "text": "2026年12月、ユベントスのDFフアン・カバルが試合中に内転筋長腱の部分断裂という重傷を負いました。ユベントスに1月の左サイドバック補強を急がせる要因となった、カバルが負傷した対戦相手のクラブはどこでしょう？",
+      "options": [
+        "サッスオーロ",
+        "ナポリ",
+        "ACミラン",
+        "インテル"
+      ],
+      "answerIndex": 0,
+      "explanation": "フアン・カバルはサッスオーロ戦で内転筋長腱の部分断裂という重傷を負い、手術により少なくとも2〜3ヶ月の離脱が確定しました。これによりユベントスは左サイドバックの緊急補強を迫られています。",
+      "trivia": "ユベントスはUEFAとのファイナンシャル・フェアプレー（和解協定）の厳しい制約を受けており、新しい選手を獲得するための資金繰りや交渉が非常に難航すると報じられています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10027",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-world-buzz",
+      "tags": [
+        "プレミアリーグ",
+        "マンチェスター・シティ",
+        "ニュース"
+      ],
+      "text": "2026年12月初旬、スポンサーシップ収入を巡りプレミアリーグ独立委員会から958ページに及ぶ「財務規則違反」の裁定を公表され、証拠が不当に退けられたとして異議を唱える公式声明を出したクラブはどこ？",
+      "options": [
+        "マンチェスター・シティ",
+        "チェルシー",
+        "エヴァートン",
+        "ノッティンガム・フォレスト"
+      ],
+      "answerIndex": 0,
+      "explanation": "マンチェスター・シティは115以上の財務規則違反について有罪と判定された裁定の詳細が公開されると即座に反論し、アブダビ政府からの資金提供の正当性を主張して控訴しました。",
+      "trivia": "裁定文は全958ページという膨大な量になり、控訴審の結果は2027年以降に持ち越されると報じられています。シティは「アブダビ政府からの資金提供は観光投資の一環で適法」と真っ向から争う姿勢です。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10028",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "world",
+      "league": "premier",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-world-buzz",
+      "tags": [
+        "チェルシー",
+        "リヴァプール",
+        "モイセス・カイセド"
+      ],
+      "text": "2026年12月5日に行われたプレミアリーグのチェルシー対リヴァプール（3-0でチェルシー勝利）。中盤を支配し、前半17分にヘディングで貴重な先制ゴールを決めたエクアドル代表MFは誰？",
+      "options": [
+        "モイセス・カイセド",
+        "エンソ・フェルナンデス",
+        "ロメオ・ラヴィア",
+        "コール・パーマー"
+      ],
+      "answerIndex": 0,
+      "explanation": "モイセス・カイセドはペドロ・ネトのコーナーキックから先制のヘディングシュートを叩き込み、攻守において圧倒的なパフォーマンスを披露し3-0の勝利に貢献しました。",
+      "trivia": "シャビ・アロンソ監督が率いるチェルシーは、この試合で退場者を出したイラオラ率いるリヴァプールに対し、交代出場で入ったエメハとエステヴァン・ウィリアンも立て続けに得点し快勝を収めました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 14,
+        "matchDate": "2026-12-05",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10029",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "world",
+      "league": "ucl",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-world-buzz",
+      "tags": [
+        "UEFAチャンピオンズリーグ",
+        "PSG",
+        "ビジャレアル"
+      ],
+      "text": "2026年11月3日に行われたUEFAチャンピオンズリーグで、パリ・サンジェルマンがビジャレアルに6-0で大勝しました。この試合でPSGが「CL史上最速となる4ゴール」を奪うのに要した時間は開始から何分？",
+      "options": [
+        "17分",
+        "11分",
+        "22分",
+        "27分"
+      ],
+      "answerIndex": 0,
+      "explanation": "PSGはジョアン・ネヴェス、デジレ・ドゥエ、セニー・マユル、ファビアン・ルイスが次々とゴールを重ね、開始からわずか17分間で4点を奪うという大会新記録を樹立しました。",
+      "trivia": "後半にもファビアン・ルイスと10代のダヴィド・ボリーが追加点を挙げ、PSGはアウェーで圧倒的な6-0の勝利を飾りました。パリ・サンジェルマンはこの試合での勝利でリーグフェーズ無傷の連勝を記録しています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 4,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_10030",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "world",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-world-buzz",
+      "tags": [
+        "U-17ワールドカップ",
+        "ベルギー",
+        "若手選手"
+      ],
+      "text": "2026年11月30日に行われたFIFA U-17ワールドカップのラウンド32で、ベルギーがサウジアラビアを2-0で下しました。この試合でベルギーの全2ゴールを決めた選手の組み合わせとして正しいのは？",
+      "options": [
+        "イェレ・ドリエッセンとザンダー・ディルクス",
+        "キヤン・アチャバールとマテオ・ソリア",
+        "イリアス・ベンクティブとティヌス・モールタマー",
+        "ルカ・オイエンとマリオ・ストロイケン"
+      ],
+      "answerIndex": 0,
+      "explanation": "前半34分にイェレ・ドリエッセンが先制点を挙げ、後半57分にはザンダー・ディルクスが追加点を決めて2-0の勝利を収めました。",
+      "trivia": "ラウンド16で対戦するイタリアとは、2026年夏のU-17 EURO決勝でも対戦しており、その時はイタリアが後半ATの同点弾からPK戦の末に勝利していました。ベルギーにとってはリベンジマッチとなります。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-11-30",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    }
+  ]
+}

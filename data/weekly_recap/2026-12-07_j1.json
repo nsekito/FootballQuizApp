@@ -1,0 +1,1045 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-07T02:23:10Z",
+  "category": "match_recap",
+  "league_type": "j1",
+  "date": "2026-12-07",
+  "questions": [
+    {
+      "id": "w_00001",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "J1",
+        "サンフレッチェ広島",
+        "ヴィッセル神戸"
+      ],
+      "text": "2026年12月6日に行われたJ1リーグ第18節、サンフレッチェ広島とヴィッセル神戸の上位対決に勝利したのはどちらのクラブですか？",
+      "options": [
+        "ヴィッセル神戸",
+        "サンフレッチェ広島",
+        "引き分け",
+        "試合中止"
+      ],
+      "answerIndex": 0,
+      "explanation": "エディオンピースウイング広島で行われた試合は、後半にアウェイのヴィッセル神戸が先制し、そのまま0-1で勝利しました。",
+      "trivia": "広島はこの試合、シュート20本を放ちながらも神戸のGK権田修一の好セーブに阻まれ無得点に終わりました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00002",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "J1",
+        "FC東京",
+        "川崎フロンターレ",
+        "多摩川クラシコ"
+      ],
+      "text": "2026年12月4日に開催されたJ1リーグ第18節、「多摩川クラシコ」となったFC東京と川崎フロンターレの一戦の試合結果として正しいものはどれですか？",
+      "options": [
+        "FC東京が1-0で勝利した",
+        "川崎フロンターレが1-0で勝利した",
+        "2-2の引き分けに終わった",
+        "0-0のスコアレスドローに終わった"
+      ],
+      "answerIndex": 0,
+      "explanation": "味の素スタジアムで行われた多摩川クラシコは、FC東京が1-0で川崎フロンターレを下し、勝利を収めました。",
+      "trivia": "「多摩川クラシコ」は、多摩川を挟んで本拠地を構えるFC東京と川崎フロンターレのライバル対決を指す呼称です。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-04",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00003",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "ACL",
+        "ヴィッセル神戸",
+        "国際大会"
+      ],
+      "text": "2026年12月1日に行われたAFCチャンピオンズリーグエリート（ACLE）のリーグステージ第6節で、オーストラリアのニューカッスル・ジェッツに1-0で勝利したJリーグのクラブはどこですか？",
+      "options": [
+        "ヴィッセル神戸",
+        "川崎フロンターレ",
+        "横浜F・マリノス",
+        "サンフレッチェ広島"
+      ],
+      "answerIndex": 0,
+      "explanation": "ヴィッセル神戸はホームのノエビアスタジアム神戸でニューカッスル・ジェッツと対戦し、1-0で勝利を収めました。",
+      "trivia": "ACLEは2024-25シーズンから新設されたアジア最高峰のクラブ大会で、東西のリーグステージ制が採用されています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 6,
+        "matchDate": "2026-12-01",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00004",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j2",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "J2",
+        "FC今治",
+        "大分トリニータ",
+        "試合中止"
+      ],
+      "text": "2026年12月6日に開催が予定されていましたが、雷の影響により試合途中で中止となったJ2リーグ第21節の対戦カードはどれですか？",
+      "options": [
+        "FC今治 vs 大分トリニータ",
+        "モンテディオ山形 vs いわきFC",
+        "ベガルタ仙台 vs 湘南ベルマーレ",
+        "カターレ富山 vs 大宮アルディージャ"
+      ],
+      "answerIndex": 0,
+      "explanation": "アシックス里山スタジアムで行われていたFC今治と大分トリニータの試合は、雷の影響により途中で中止となり、代替日は未定となっています。",
+      "trivia": "Jリーグの試合が雷等で中止となった場合、後日中止となった時点からの再開試合が行われることが一般的です。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 21,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00005",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "J1",
+        "FC町田ゼルビア",
+        "谷晃生"
+      ],
+      "text": "2026年12月6日のJ1リーグ第18節、FC町田ゼルビア対ファジアーノ岡山戦で、後半アディショナルタイムに劇的な同点ゴールを決めた町田の選手は誰ですか？",
+      "options": [
+        "谷晃生",
+        "昌子源",
+        "望月ヘンリー海輝",
+        "藤尾翔太"
+      ],
+      "answerIndex": 0,
+      "explanation": "0-1とビハインドで迎えた90+2分、左コーナーキックにGKの谷晃生が飛び込んで足先で合わせ、起死回生の同点ゴールを記録しました。",
+      "trivia": "ゴールキーパーの得点は非常に珍しいですが、セットプレーのチャンスで試合終盤に前線へ上がる「パワープレー」から生まれることが多くあります。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00006",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "J1",
+        "大迫勇也",
+        "ヴィッセル神戸",
+        "記録達成"
+      ],
+      "text": "2026年12月6日に行われたJ1リーグ第18節の広島対神戸戦で決勝ゴールを挙げ、見事J1通算100ゴールを達成したヴィッセル神戸の選手は誰ですか？",
+      "options": [
+        "大迫勇也",
+        "武藤嘉紀",
+        "宮代大聖",
+        "井手口陽介"
+      ],
+      "answerIndex": 0,
+      "explanation": "後半53分に右足のボレーシュートで先制点を挙げた大迫勇也は、この得点がJ1通算100ゴール目のメモリアルゴールとなりました。",
+      "trivia": "大迫勇也は高校サッカーの名門・鹿児島城西高校出身で、全国高校サッカー選手権での1大会最多得点記録（10得点）を持っています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00007",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "J1",
+        "ジェフユナイテッド千葉",
+        "鹿島アントラーズ"
+      ],
+      "text": "2026年12月5日のJ1リーグ第18節、鹿島アントラーズはホームでジェフユナイテッド千葉に2-3で敗れました。この試合で千葉の決勝ゴールを決めた選手は誰ですか？",
+      "options": [
+        "ホシャ",
+        "鈴木大拙",
+        "小森飛絢",
+        "田中和樹"
+      ],
+      "answerIndex": 0,
+      "explanation": "鹿島の若手選手がプロ初ゴールを挙げるなど激しい打ち合いとなりましたが、最後は千葉のホシャが決勝弾を決め3-2で勝利しました。",
+      "trivia": "ジェフユナイテッド千葉は2025年シーズンにJ1昇格プレーオフを勝ち抜き、16年ぶりとなる悲願のJ1復帰を果たしています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-05",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00008",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "ACL",
+        "柏レイソル",
+        "大勝"
+      ],
+      "text": "2026年12月1日に行われたAFCチャンピオンズリーグエリート（ACLE）第6節で、ベトナムのコンアン・ハノイを相手にホームで5-0の大勝を収めたJリーグクラブはどこですか？",
+      "options": [
+        "柏レイソル",
+        "ガンバ大阪",
+        "鹿島アントラーズ",
+        "京都サンガF.C."
+      ],
+      "answerIndex": 0,
+      "explanation": "三協フロンテア柏スタジアムで行われた一戦で、柏レイソルは攻撃陣が爆発し、コンアン・ハノイに5-0の快勝を収めました。",
+      "trivia": "柏レイソルはこの試合で快勝した後、週末のJ1リーグ戦（対アビスパ福岡）でも遠藤のゴールにより1-0で勝利し、好調を維持しています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 6,
+        "matchDate": "2026-12-01",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00009",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "J1",
+        "ゴールキーパー",
+        "谷晃生",
+        "記録"
+      ],
+      "text": "2026年12月6日に行われたJ1リーグ第18節の町田対岡山戦で、FC町田ゼルビアのGK谷晃生がゴールを記録しました。Jリーグ公式戦におけるGKの得点は、谷選手で史上何人目となったでしょうか？",
+      "options": [
+        "12人目",
+        "10人目",
+        "15人目",
+        "8人目"
+      ],
+      "answerIndex": 0,
+      "explanation": "Jリーグ公式戦でのGKの得点は谷晃生で史上12人目となりました。前週の11月29日にはJ2富山のGK平尾駿輝も得点しており、2週連続の快挙でした。",
+      "trivia": "同一シーズンに複数のGKが得点を記録するのは、2014年の土井康平（盛岡）と山岸範宏（山形）以来、12年ぶりの珍しい出来事です。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00010",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j2",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "J2",
+        "ジュビロ磐田",
+        "徳島ヴォルティス"
+      ],
+      "text": "2026年12月5日に行われたJ2リーグ第21節、徳島ヴォルティス対ジュビロ磐田戦は1-1の引き分けに終わりました。後半36分に磐田の同点ゴールを決めた選手は誰ですか？",
+      "options": [
+        "野澤零温",
+        "乾貴士",
+        "角昂志郎",
+        "佐藤凌我"
+      ],
+      "answerIndex": 0,
+      "explanation": "1点ビハインドの後半36分、乾貴士のスルーパスに抜け出した途中出場の野澤零温が右足でシュートを沈め、磐田が同点に追いつきました。",
+      "trivia": "この試合で磐田は相手を大きく上回る計23本のシュートを放ち猛攻を仕掛けましたが、逆転には至らず敵地で勝ち点1を分け合いました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 21,
+        "matchDate": "2026-12-05",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00011",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "FC東京",
+        "川崎フロンターレ",
+        "多摩川クラシコ",
+        "J1"
+      ],
+      "text": "2026年12月4日に行われたJ1第18節の「多摩川クラシコ」で川崎フロンターレを1-0で破り、17試合連続無敗でリーグ首位をキープしているクラブはどこでしょう？",
+      "options": [
+        "FC東京",
+        "町田ゼルビア",
+        "ヴィッセル神戸",
+        "柏レイソル"
+      ],
+      "answerIndex": 0,
+      "explanation": "FC東京は国立競技場で行われた川崎フロンターレとのダービーマッチを制し、勝点を41に伸ばして首位を堅持しました。",
+      "trivia": "FC東京が「多摩川クラシコ」で連勝を飾ったのは、2008年以来およそ18年ぶりの快挙となりました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-04",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00012",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "町田ゼルビア",
+        "谷晃生",
+        "J1",
+        "ゴールキーパー"
+      ],
+      "text": "2026年12月6日に行われたJ1第18節、FC町田ゼルビア対ファジアーノ岡山の試合で、後半アディショナルタイムに劇的な同点ゴールを決めた町田のゴールキーパーは誰でしょう？",
+      "options": [
+        "谷晃生",
+        "大迫敬介",
+        "鈴木彩艶",
+        "前川黛也"
+      ],
+      "answerIndex": 0,
+      "explanation": "1点ビハインドで迎えた後半AT、コーナーキックから攻撃参加した日本代表GKの谷晃生が劇的な同点ゴールを決め、町田を敗戦の危機から救いました。",
+      "trivia": "GKのフィールドゴールはJリーグ全体でも非常に珍しく、決まれば世界的なニュースになることもあります。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00013",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "ジェフユナイテッド千葉",
+        "鹿島アントラーズ",
+        "ホシャ",
+        "J1"
+      ],
+      "text": "2026年12月5日のJ1第18節、ジェフユナイテッド千葉対鹿島アントラーズ戦は激しい点の取り合いとなりました。後半アディショナルタイム（90+5分）に決勝ボレー弾を決め、千葉を3-2の勝利に導いた長身ストライカーは誰でしょう？",
+      "options": [
+        "ホシャ",
+        "ドゥドゥ",
+        "エドゥアルド",
+        "呉屋大翔"
+      ],
+      "answerIndex": 0,
+      "explanation": "2-1から後半ATに鹿島に同点に追いつかれたものの、そのわずか2分後に身長2メートルのFWホシャが劇的な決勝ボレーシュートを叩き込みました。",
+      "trivia": "ホシャ（レオナルド・ホシャ）はポルトガル国籍の大型ストライカーで、満員のフクダ電子アリーナを大いに熱狂させました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-05",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00014",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "柏レイソル",
+        "遠藤渓太",
+        "アビスパ福岡",
+        "J1"
+      ],
+      "text": "2026年12月6日のJ1第18節アビスパ福岡戦で、決勝ゴールを挙げて柏レイソルの1-0の勝利と2位キープに大きく貢献した元日本代表MFは誰でしょう？",
+      "options": [
+        "遠藤渓太",
+        "小泉佳穂",
+        "戸嶋祥郎",
+        "中川敦瑛"
+      ],
+      "answerIndex": 0,
+      "explanation": "遠藤渓太が前半33分に右足で放ったシュートがディフレクションでGKの逆を突いて決まり、これが決勝点となって柏レイソルが首位を猛追しています。",
+      "trivia": "遠藤渓太は横浜F・マリノスやFC東京、さらにはドイツでのプレー経験を持つドリブラーで、2026/27シーズンから柏レイソルに完全移籍しています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00015",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "FC東京",
+        "長倉幹樹",
+        "得点ランキング",
+        "J1"
+      ],
+      "text": "2026年12月4日のJ1第18節川崎フロンターレ戦で決勝ゴールを挙げ、得点ランキングでも上位（第17節終了時点で10得点）につけているFC東京のストライカーは誰でしょう？",
+      "options": [
+        "長倉幹樹",
+        "マルセロ・ヒアン",
+        "仲川輝人",
+        "俵積田晃太"
+      ],
+      "answerIndex": 0,
+      "explanation": "前半45分、マルセロ・ヒアンのシュートコース上で長倉幹樹がわずかに触れてコースを変え、首位FC東京を勢いづける決勝点をもたらしました。",
+      "trivia": "長倉幹樹は浦和レッズの育成組織出身ですがトップ昇格できず、関東サッカーリーグを経てJリーグの舞台に這い上がった苦労人です。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-04",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00016",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "ジェフユナイテッド千葉",
+        "日高大",
+        "大記録",
+        "J1"
+      ],
+      "text": "2026年12月5日に行われたJ1第18節のジェフユナイテッド千葉対鹿島アントラーズ戦で同点ゴールを決め、「地域リーグ、JFL、J3、J2、J1」の全5カテゴリーでの得点という偉業を達成した千葉の選手は誰でしょう？",
+      "options": [
+        "日高大",
+        "安井拓也",
+        "津久井匠海",
+        "イサカ・ゼイン"
+      ],
+      "answerIndex": 0,
+      "explanation": "日高大は前半45分にフリーキックのこぼれ球を押し込んでJ1初得点を記録し、日本の主要全5カテゴリーでゴールを決めた数少ない選手となりました。",
+      "trivia": "同じく全5カテゴリーでの得点記録を持つ選手には、かつてジェフユナイテッド千葉などでもプレーした福満隆貴らがいます。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-05",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00017",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "吉田麻也",
+        "移籍",
+        "退団",
+        "LAギャラクシー"
+      ],
+      "text": "2026年11月、所属していたアメリカ・MLSのクラブからの退団が発表され、今後の去就が注目されている元日本代表DFは誰でしょう？",
+      "options": [
+        "吉田麻也",
+        "長友佑都",
+        "酒井宏樹",
+        "昌子源"
+      ],
+      "answerIndex": 0,
+      "explanation": "LAギャラクシーは2026年11月20日に吉田麻也との契約満了による退団を発表しました。今後の進路に大きな注目が集まっています。",
+      "trivia": "吉田麻也はLAギャラクシーでの生活ですっかりアメリカの文化に馴染み、自身のポッドキャストなどでも現地での様子を度々語っていました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00018",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "小林悠",
+        "現役引退",
+        "川崎フロンターレ",
+        "多摩川クラシコ"
+      ],
+      "text": "2026年限りでの現役引退を発表しており、2026年12月4日に国立競技場で行われたFC東京との「多摩川クラシコ」に向けても強い意気込みを語っていた川崎フロンターレのストライカーは誰でしょう？",
+      "options": [
+        "小林悠",
+        "家長昭博",
+        "大島僚太",
+        "知念慶"
+      ],
+      "answerIndex": 0,
+      "explanation": "川崎フロンターレ一筋でプレーし、2017年にはJリーグMVPと得点王にも輝いた小林悠は、2026年限りでの現役引退を発表しています。",
+      "trivia": "小林悠は大学4年時に前十字靭帯断裂の重傷を負いましたが、川崎フロンターレは内定を取り消さず、彼はプロ生活をリハビリからスタートさせました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00019",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "今井智基",
+        "現役引退",
+        "FC町田ゼルビア"
+      ],
+      "text": "大宮アルディージャや柏レイソル、海外クラブなどを経て、2026年11月に今季所属したFC町田ゼルビアで現役引退を発表したDFは誰でしょう？",
+      "options": [
+        "今井智基",
+        "鈴木準弥",
+        "高橋祥平",
+        "三竿雄斗"
+      ],
+      "answerIndex": 0,
+      "explanation": "今井智基は14年間のプロ生活に終止符を打ち、2026年11月に現役引退を発表しました。オーストラリアのウェスタン・ユナイテッドでもプレー経験があります。",
+      "trivia": "今井智基はスピードと対人の強さを武器に活躍し、オーストラリア時代にはリーグ優勝も経験しています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00020",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "山本悠樹",
+        "川崎フロンターレ",
+        "負傷"
+      ],
+      "text": "2026年12月5日、左足の三角じん帯損傷などの負傷を発表された川崎フロンターレのMFは誰でしょう？",
+      "options": [
+        "山本悠樹",
+        "脇坂泰斗",
+        "瀬古樹",
+        "橘田健人"
+      ],
+      "answerIndex": 0,
+      "explanation": "川崎フロンターレは2026年12月5日、MF山本悠樹が左足三角じん帯損傷および左前下脛腓じん帯損傷のケガを負ったことを発表しました。",
+      "trivia": "山本悠樹はガンバ大阪での活躍を経て2024年に川崎フロンターレへ完全移籍加入し、高い戦術眼で中盤の要としてプレーしています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00021",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j2",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "いわきFC",
+        "チョン・ソホ",
+        "契約満了"
+      ],
+      "text": "2026年11月30日、契約満了による退団が発表された、いわきFCに所属していた19歳の韓国人MFは誰でしょう？",
+      "options": [
+        "チョン・ソホ",
+        "パク・ジュンヨン",
+        "キム・テヒョン",
+        "イ・スンウォン"
+      ],
+      "answerIndex": 0,
+      "explanation": "いわきFCは2026年11月30日、韓国出身のMFチョン・ソホとの契約が満了となり、チームを離れることを発表しました。",
+      "trivia": "チョン・ソホは韓国の輔仁高校からいわきFCへ加入した若手有望株でしたが、Jリーグでの出場機会に恵まれませんでした。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00022",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "V・ファーレン長崎",
+        "監督交代",
+        "齊藤俊秀"
+      ],
+      "text": "2026年12月2日、V・ファーレン長崎は高木琢也監督の退任と新監督の就任を発表しました。新たに指揮を執る、前日本代表コーチは誰でしょうか？",
+      "options": [
+        "齊藤俊秀",
+        "名波浩",
+        "前田遼一",
+        "長谷部誠"
+      ],
+      "answerIndex": 0,
+      "explanation": "降格圏の19位に沈む長崎は、2026年12月1日付で高木琢也監督が退任し、日本代表のコーチを務めていた齊藤俊秀氏が新監督に就任することを発表しました。",
+      "trivia": "齊藤俊秀氏は現役時代、清水エスパルスなどで活躍し、日本代表としても1998年のフランスW杯に出場した経験を持っています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00023",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "FC東京",
+        "多摩川クラシコ",
+        "国立競技場"
+      ],
+      "text": "2026年12月4日に国立競技場で川崎フロンターレとの「多摩川クラシコ」を戦ったFC東京ですが、試合前にクラブから異例の声明が発表されました。その内容はどのようなものでしょうか？",
+      "options": [
+        "「多摩川クラシコだから、何かをやる」をやめます",
+        "これを最後の「多摩川クラシコ」とします",
+        "今後の「多摩川クラシコ」はすべて国立で開催します",
+        "「多摩川クラシコ」の名称を公募で変更します"
+      ],
+      "answerIndex": 0,
+      "explanation": "両クラブがアイディアを出し合ってエンタメ企画を実現させてきた「多摩川クラシコ」ですが、首位を走るFC東京は試合に集中するための異例の「脱・イベント宣言」を行いました。",
+      "trivia": "この日の多摩川クラシコは、長倉幹樹選手の決勝ゴールにより1-0でFC東京が勝利し、堅守で首位を快走しています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-04",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00024",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j2",
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "RB大宮アルディージャ",
+        "スチュアート・ウェバー",
+        "Jリーグ処分"
+      ],
+      "text": "2026年12月3日、JリーグはRB大宮アルディージャのスチュアート・ウェバー ヘッドオブスポーツに対し、審判員への不適切な言動があったとして4試合の出場停止と罰金20万円の処分を下しました。この処分により、試合会場で禁止された行為はどれでしょうか？",
+      "options": [
+        "選手・スタッフへの直接対面",
+        "観客席からの試合観戦",
+        "クラブ公式SNSでの発信",
+        "試合後の記者会見への出席"
+      ],
+      "answerIndex": 0,
+      "explanation": "Jリーグ規律委員会は審判員に対する攻撃的・侮辱的な言動を重く見て、強化トップに異例の処分を下しました。対象試合ではベンチやロッカールームへの立ち入りや、選手・スタッフとの直接対面も禁止されます。",
+      "trivia": "RB大宮アルディージャはレッドブル社による買収に伴い、2025年シーズンから大宮アルディージャからクラブ名等を変更して活動しています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00025",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "川崎フロンターレ",
+        "小林悠",
+        "引退セレモニー"
+      ],
+      "text": "2026年12月3日、川崎フロンターレは今季限りで現役を引退する小林悠の引退セレモニーを、12月19日の第20節終了後に実施すると発表しました。この日の対戦相手はどのクラブでしょうか？",
+      "options": [
+        "柏レイソル",
+        "鹿島アントラーズ",
+        "FC東京",
+        "横浜F・マリノス"
+      ],
+      "answerIndex": 0,
+      "explanation": "川崎フロンターレは、2027年1月1日をもって現役を引退する元日本代表FW小林悠選手の引退セレモニーを、12月19日のホームゲーム・柏レイソル戦の試合後に実施すると発表しました。",
+      "trivia": "小林悠選手は川崎フロンターレ一筋でプレーし、クラブが初優勝した2017年にはJ1リーグ得点王と最優秀選手賞（MVP）のダブル受賞を果たしました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00026",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j2",
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "レノファ山口FC",
+        "ネーミングライツ",
+        "スタジアム"
+      ],
+      "text": "2026年11月30日、レノファ山口FCのホームスタジアムの新しいネーミングライツパートナーが発表され、命名権料も大幅にアップしました。2027年1月12日から使用される新スタジアム名は何でしょうか？",
+      "options": [
+        "ビジコム維新スタジアム",
+        "やまぎん維新スタジアム",
+        "ユーピーアール維新スタジアム",
+        "ユニクロ維新スタジアム"
+      ],
+      "answerIndex": 0,
+      "explanation": "これまでの株式会社みらいふに代わり、株式会社ビジコムと契約が締結され、2027年1月から「ビジコム維新スタジアム」の愛称が使用されることになりました。命名権料は年額1200万円から2050万円へ大幅アップしました。",
+      "trivia": "レノファ山口FCのホームスタジアムは、山口県山口市の維新百年記念公園内に位置し、陸上競技場としても数多くの大会で使用されています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00027",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "J1リーグ",
+        "FC町田ゼルビア",
+        "谷晃生",
+        "劇的ゴール"
+      ],
+      "text": "2026年12月6日に行われたJ1リーグ第18節、FC町田ゼルビア対ファジアーノ岡山は1-1の引き分けに終わりました。この試合の後半アディショナルタイムに、コーナーキックからジャンピングボレーで劇的な同点ゴールを決めた選手は誰でしょう？",
+      "options": [
+        "谷晃生",
+        "相馬勇紀",
+        "西村拓真",
+        "黒川淳史"
+      ],
+      "answerIndex": 0,
+      "explanation": "1点ビハインドで迎えた後半アディショナルタイム、相馬勇紀のコーナーキックに合わせたのは、攻撃に参加していたGKの谷晃生でした。見事なジャンピングボレーを突き刺し、チームを救う劇的な同点ゴールとなりました。",
+      "trivia": "GKによる得点はJリーグの歴史でも非常に珍しく、セットプレーでのヘディング弾が大半ですが、今回は足でのボレーシュートという難易度の高い一撃でした。谷自身にとってもキャリア初ゴールです。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00028",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "J1リーグ",
+        "ヴィッセル神戸",
+        "大迫勇也",
+        "記録達成"
+      ],
+      "text": "2026年12月6日に行われたJ1リーグ第18節のサンフレッチェ広島対ヴィッセル神戸戦で、決勝点となるボレーシュートを決め、見事J1通算100ゴールを達成した選手は誰でしょう？",
+      "options": [
+        "大迫勇也",
+        "武藤嘉紀",
+        "宮代大聖",
+        "加藤陸次樹"
+      ],
+      "answerIndex": 0,
+      "explanation": "0-0で迎えた53分、高橋壱晟のヘディングでの折り返しを大迫勇也が右足ボレーで叩き込みました。これが決勝点となるとともに、大迫にとってメモリアルなJ1通算100ゴール目となりました。",
+      "trivia": "この試合では、神戸のGK権田修一が広島の猛攻（シュート12本、CK14本）を跳ね返し、計8回のセーブを記録する大活躍を見せました。両ベテランの勝負強さが光った一戦です。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-06",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00029",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "J1リーグ",
+        "ジェフユナイテッド千葉",
+        "レオナルド・ホシャ",
+        "鹿島アントラーズ"
+      ],
+      "text": "2026年12月5日に行われたJ1リーグ第18節のジェフユナイテッド千葉対鹿島アントラーズ戦は、3-2の劇的な幕切れとなりました。後半アディショナルタイムに鹿島に同点に追いつかれた直後、千葉の決勝ゴールを決めた選手は誰でしょう？",
+      "options": [
+        "レオナルド・ホシャ",
+        "日高大",
+        "津久井匠海",
+        "小森飛絢"
+      ],
+      "answerIndex": 0,
+      "explanation": "千葉は90+3分に鹿島に同点に追いつかれましたが、そのわずか2分後の90+5分にレオナルド・ホシャが劇的な決勝ゴールを決め、ホームの千葉が勝利を収めました。",
+      "trivia": "決勝点を決めたレオナルド・ホシャは、2026年夏に千葉に加入した身長200cmの超大型ストライカーです。彼を含め、この試合では日高大、津久井匠海らが得点を挙げ、ジェフは王者・鹿島を撃破して13位に浮上しました。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": 18,
+        "matchDate": "2026-12-05",
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00030",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "J1リーグ",
+        "秋春制",
+        "ウインターブレイク",
+        "Jリーグ日程"
+      ],
+      "text": "2026-27シーズンから秋春制へと移行したJリーグ。J1リーグは積雪や寒さの影響を考慮して「ウインターブレイク（冬季中断期間）」に入りますが、2026年の年内最終戦となるのは第何節でしょうか？",
+      "options": [
+        "第20節",
+        "第18節",
+        "第19節",
+        "第21節"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026-27シーズンのJ1リーグは、2026年12月19日に予定されている第20節を最後に約2ヶ月間のウインターブレイクに入ります。リーグ戦の再開は2027年2月13日の第21節からとなります。",
+      "trivia": "J1リーグは約8週間の中断となりますが、J2とJ3リーグは一足早く12月13日の第22節で年内の試合を終え、再開は2月20日の第23節と、約10週間の少し長めの中断期間が設けられています。",
+      "referenceDate": "2026-12-07",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-07",
+        "expiryDate": "2026-12-14",
+        "season": "2026-27"
+      }
+    }
+  ]
+}
