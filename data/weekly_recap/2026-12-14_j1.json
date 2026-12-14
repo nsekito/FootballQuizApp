@@ -1,0 +1,1044 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-14T09:27:50Z",
+  "category": "match_recap",
+  "league_type": "j1",
+  "date": "2026-12-14",
+  "questions": [
+    {
+      "id": "w_00001",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "J1",
+        "FC東京",
+        "アビスパ福岡"
+      ],
+      "text": "2026年12月13日に行われた明治安田J1リーグ第19節で、アビスパ福岡を3-1で下し、首位でシーズンを折り返したクラブはどこでしょう？",
+      "options": [
+        "FC東京",
+        "柏レイソル",
+        "FC町田ゼルビア",
+        "サンフレッチェ広島"
+      ],
+      "answerIndex": 0,
+      "explanation": "FC東京はアビスパ福岡とのアウェイゲームで、安斎颯馬の2ゴールなどで3-1の逆転勝利を収めました。これにより勝ち点を44に伸ばし、首位でシーズンを折り返しています。",
+      "trivia": "安斎颯馬はこの試合でPKを含む2得点を挙げる活躍を見せ、チームの逆転勝利の立役者となりました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": 19,
+        "matchDate": "2026-12-13",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00002",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "J1",
+        "FC町田ゼルビア",
+        "セレッソ大阪"
+      ],
+      "text": "2026年12月12日に行われた明治安田J1リーグ第19節で、ミッチェル・デュークの2ゴールによりセレッソ大阪に逆転勝利し、暫定2位に浮上したクラブはどこでしょう？",
+      "options": [
+        "FC町田ゼルビア",
+        "ガンバ大阪",
+        "ヴィッセル神戸",
+        "サンフレッチェ広島"
+      ],
+      "answerIndex": 0,
+      "explanation": "FC町田ゼルビアはアウェイでセレッソ大阪と対戦し、先制を許すもミッチェル・デュークの2ゴールで2-1と逆転勝利を収めました。この勝利で暫定2位に浮上しています。",
+      "trivia": "ミッチェル・デュークはこの日、後半だけで2ゴールを奪う決定力の高さを見せつけ、チームを救いました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": 19,
+        "matchDate": "2026-12-12",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00003",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j2",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "J2",
+        "アルビレックス新潟",
+        "ジュビロ磐田"
+      ],
+      "text": "2026年12月13日に行われた明治安田J2リーグ第22節で、首位のアルビレックス新潟がジュビロ磐田を相手にアウェイで奪ったゴール数はいくつでしょう？",
+      "options": [
+        "6ゴール",
+        "4ゴール",
+        "5ゴール",
+        "7ゴール"
+      ],
+      "answerIndex": 0,
+      "explanation": "首位のアルビレックス新潟は、アウェイでジュビロ磐田と対戦し、0-6というスコアで圧勝しました。守備が武器だった磐田を大差で粉砕しています。",
+      "trivia": "ジュビロ磐田がJ2の舞台で0-6というスコアで敗れたのは、クラブ史上初めての屈辱的な記録となりました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": 22,
+        "matchDate": "2026-12-13",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00004",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "日本代表",
+        "U-17W杯",
+        "フランス"
+      ],
+      "text": "2026年12月7日、FIFA U-17ワールドカップ カタール2026の準々決勝が行われ、U-17日本代表は惜しくも敗れ史上初のベスト4進出を逃しました。この試合の対戦相手はどこでしょう？",
+      "options": [
+        "フランス",
+        "スペイン",
+        "イタリア",
+        "ブラジル"
+      ],
+      "answerIndex": 0,
+      "explanation": "U-17日本代表は強豪フランスと対戦し、試合終盤まで0-0の接戦を演じましたが、後半40分にノア・ルフンドゥに決勝点を奪われ、0-1で惜敗しました。",
+      "trivia": "フランスはこの試合まで無失点を続けており、日本も前半終了間際に北原槙のミドルシュートがポストを直撃するなど、あと一歩まで追い詰めました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-12-07",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00005",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "J1",
+        "清水エスパルス",
+        "ヴィッセル神戸"
+      ],
+      "text": "2026年12月12日の明治安田J1リーグ第19節、清水エスパルスはヴィッセル神戸に対して0-2から3-2の逆転勝利を収めました。この試合で反撃の狼煙となるゴールと決勝ゴールの2得点を挙げた選手は誰でしょう？",
+      "options": [
+        "ジャーメイン良",
+        "藤井智也",
+        "北川航也",
+        "カルリーニョス・ジュニオ"
+      ],
+      "answerIndex": 0,
+      "explanation": "清水エスパルスは前半に2点を先行される展開でしたが、後半立ち上がりに途中出場のジャーメイン良が1点を返し、直後に藤井智也が同点弾。さらに74分にジャーメイン良が決勝ゴールを挙げました。",
+      "trivia": "途中出場から2ゴールを奪って試合をひっくり返したジャーメイン良は、今季チームの切り札として抜群の存在感を放っています。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": 19,
+        "matchDate": "2026-12-12",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00006",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j2",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "J2",
+        "ヴァンフォーレ甲府",
+        "ブラウブリッツ秋田"
+      ],
+      "text": "2026年12月12日に行われた明治安田J2リーグ第22節で、ヴァンフォーレ甲府はブラウブリッツ秋田に3点のビハインドから追いつき3-3で引き分けました。この試合で2ゴールを挙げて猛反撃の口火を切った甲府の選手は誰でしょう？",
+      "options": [
+        "福元竣",
+        "遠藤光",
+        "三平和司",
+        "長谷川元希"
+      ],
+      "answerIndex": 0,
+      "explanation": "ヴァンフォーレ甲府はホームで秋田に3点をリードされる苦しい展開でしたが、65分と85分に福元竣が連続ゴールを奪い、後半アディショナルタイムに遠藤光が劇的な同点ゴールを決めました。",
+      "trivia": "甲府はJ1昇格プレーオフ出場権を争う中で、土壇場で執念のドローに持ち込み貴重な勝ち点1を拾い上げました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": 22,
+        "matchDate": "2026-12-12",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00007",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "天皇杯",
+        "サンフレッチェ広島",
+        "京都サンガF.C."
+      ],
+      "text": "2026年12月9日の天皇杯ラウンド16で、サンフレッチェ広島は京都サンガF.C.に2-1で勝利しました。この試合で天皇杯3試合連続ゴールとなる先制点を挙げたのは誰でしょう？",
+      "options": [
+        "鮎川峻",
+        "前田直輝",
+        "大橋祐紀",
+        "満田誠"
+      ],
+      "answerIndex": 0,
+      "explanation": "サンフレッチェ広島はアウェイで京都サンガF.C.と対戦し、鮎川峻のゴールで先制しました。鮎川にとっては天皇杯3戦連発となるゴールでした。その後、前田直輝が決勝点を挙げています。",
+      "trivia": "鮎川峻はリーグ戦では出場機会が限られているものの、カップ戦で結果を残し、広島の強力なアタッカー陣の中で猛アピールを続けています。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-12-09",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00008",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "天皇杯",
+        "ガンバ大阪",
+        "浦和レッズ"
+      ],
+      "text": "2026年12月9日の天皇杯ラウンド16、浦和レッズとガンバ大阪の一戦は延長戦までもつれ込みました。延長後半114分に決勝ゴールを挙げ、ガンバ大阪をベスト8に導いた選手は誰でしょう？",
+      "options": [
+        "山下諒也",
+        "イッサム・ジェバリ",
+        "食野亮太郎",
+        "倉田秋"
+      ],
+      "answerIndex": 0,
+      "explanation": "パナソニックスタジアム吹田で行われた一戦は、1-1のまま延長戦に突入しました。迎えた延長後半9分（114分）、途中出場の山下諒也が値千金の決勝ゴールを奪い、G大阪が2-1で勝利しました。",
+      "trivia": "山下諒也は55分に倉田秋との交代でピッチに入り、持ち前のスピードを活かして劇的な決勝点を奪取しました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-12-09",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00009",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "天皇杯",
+        "横浜FC",
+        "FC東京"
+      ],
+      "text": "2026年12月9日に行われた天皇杯ラウンド16（4回戦）で、リーグ戦17試合無敗で首位を走るFC東京をPK戦の末に破る金星を挙げたJ2のクラブはどこでしょう？",
+      "options": [
+        "横浜FC",
+        "V・ファーレン長崎",
+        "ファジアーノ岡山",
+        "ジェフユナイテッド千葉"
+      ],
+      "answerIndex": 0,
+      "explanation": "ニッパツ三ツ沢球技場で行われた天皇杯ラウンド16で、J2の横浜FCがJ1首位のFC東京を相手に粘り強く戦い、PK戦の末に勝利する大番狂わせを演じました。",
+      "trivia": "この試合でFC東京はなんと26本ものシュートを放ちましたが、横浜FCの堅牢な守備とGKの好セーブの前に最後までゴールを奪えず、天皇杯から姿を消しました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-12-09",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00010",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "J1",
+        "横浜F・マリノス",
+        "V・ファーレン長崎"
+      ],
+      "text": "2026年12月13日に行われた明治安田J1リーグ第19節で、横浜F・マリノスはV・ファーレン長崎を1-0で下しました。前半アディショナルタイムにこの試合の決勝点を挙げ、自身の今季リーグ戦得点数を「8」に伸ばした選手は誰でしょう？",
+      "options": [
+        "谷村海那",
+        "アンデルソン・ロペス",
+        "エウベル",
+        "西村拓真"
+      ],
+      "answerIndex": 0,
+      "explanation": "横浜F・マリノスは谷村海那が前半終了間際の45+2分に決めたゴールを最後まで守り抜き、1-0で勝利しました。この勝利により、横浜FMはリーグ戦15試合負けなしを記録しています。",
+      "trivia": "谷村海那は今シーズン、スタメンでも途中出場からでもコンスタントに得点を重ねており、マリノスの攻撃陣に欠かせない選手に成長しています。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": 19,
+        "matchDate": "2026-12-13",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00011",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "J1",
+        "順位",
+        "FC東京",
+        "秋春制"
+      ],
+      "text": "2026-27シーズンの明治安田J1リーグ、2026年12月13日の第19節を終えて、勝点44で首位に立っているクラブはどこでしょう？",
+      "options": [
+        "FC東京",
+        "柏レイソル",
+        "FC町田ゼルビア",
+        "ヴィッセル神戸"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026-27シーズンのJ1リーグ第19節を終え、FC東京が勝点44で単独首位に立っています。",
+      "trivia": "FC東京は第19節のアビスパ福岡戦で3-1の逆転勝利を収め、連続無敗記録を「18」に伸ばしました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": 19,
+        "matchDate": "2026-12-13",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00012",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "J1",
+        "得点ランキング",
+        "鹿島アントラーズ",
+        "レオ・セアラ"
+      ],
+      "text": "2026-27シーズンのJ1リーグ、2026年12月13日時点で13ゴールを挙げ、得点ランキングの首位に立っている鹿島アントラーズの選手は誰でしょう？",
+      "options": [
+        "レオ・セアラ",
+        "長倉幹樹",
+        "鈴木章斗",
+        "大迫勇也"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年12月13日時点でのJ1リーグ得点ランキングトップは、鹿島アントラーズのレオ・セアラ（13得点）です。",
+      "trivia": "2位には長倉幹樹（FC東京）と鈴木章斗（サンフレッチェ広島）が11得点で続いています。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": 19,
+        "matchDate": "2026-12-13",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00013",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "J1",
+        "順位",
+        "柏レイソル",
+        "勝ち点"
+      ],
+      "text": "2026-27シーズンのJ1リーグ、2026年12月13日の第19節を終えた時点で、首位のFC東京を勝点差「6」で追う2位のクラブはどこでしょう？",
+      "options": [
+        "柏レイソル",
+        "FC町田ゼルビア",
+        "サンフレッチェ広島",
+        "ヴィッセル神戸"
+      ],
+      "answerIndex": 0,
+      "explanation": "柏レイソルは第19節でファジアーノ岡山とスコアレスドローに終わり、勝点38で2位となっています（首位FC東京は勝点44）。",
+      "trivia": "3位には勝点37のFC町田ゼルビア、4位には勝点35のサンフレッチェ広島が続いています。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": 19,
+        "matchDate": "2026-12-13",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00014",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "J1",
+        "順位",
+        "アビスパ福岡",
+        "最下位"
+      ],
+      "text": "2026-27シーズンのJ1リーグ、2026年12月13日の第19節を終えた時点で、5連敗を喫しリーグ最下位（20位）となっているクラブはどこでしょう？",
+      "options": [
+        "アビスパ福岡",
+        "V・ファーレン長崎",
+        "東京ヴェルディ",
+        "セレッソ大阪"
+      ],
+      "answerIndex": 0,
+      "explanation": "アビスパ福岡は第19節のFC東京戦に1-3で敗れ、5連敗となり勝点8で最下位（20位）に沈んでいます。",
+      "trivia": "アビスパ福岡はFC東京戦で奥村耕平のゴールにより先制したものの、後半に3失点して逆転負けを喫しました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": 19,
+        "matchDate": "2026-12-13",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00015",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "J1",
+        "得点ランキング",
+        "サンフレッチェ広島",
+        "鈴木章斗"
+      ],
+      "text": "2026-27シーズンのJ1リーグ、2026年12月13日時点の得点ランキングで11得点を挙げ、長倉幹樹（FC東京）と並び2位タイにつけているサンフレッチェ広島の選手は誰でしょう？",
+      "options": [
+        "鈴木章斗",
+        "川辺駿",
+        "大橋祐紀",
+        "鮎川峻"
+      ],
+      "answerIndex": 0,
+      "explanation": "サンフレッチェ広島の鈴木章斗は、2026年12月13日時点で11得点を記録し、得点ランキング2位タイにつけています。",
+      "trivia": "鈴木章斗は第19節の鹿島アントラーズ戦でも、54分に同点となるPKを落ち着いて決め、チームの逆転勝利に貢献しました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": 19,
+        "matchDate": "2026-12-13",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00016",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "J1",
+        "スタッツ",
+        "浦和レッズ",
+        "ボール支配率"
+      ],
+      "text": "2026年12月13日に行われたJ1リーグ第19節の浦和レッズ対川崎フロンターレ戦において、浦和レッズは0-3で敗れましたが、この試合での浦和レッズのボール支配率は何%だったでしょう？",
+      "options": [
+        "68%",
+        "32%",
+        "45%",
+        "55%"
+      ],
+      "answerIndex": 0,
+      "explanation": "この試合で浦和レッズはボール支配率68%を記録し、試合の主導権を握ったかに見えましたが、ゴールを奪えずに0-3で敗れました。",
+      "trivia": "浦和レッズはシュート数でも19本対11本と川崎フロンターレを大きく上回りましたが、終盤に退場者を出すなど苦しい展開となりました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": 19,
+        "matchDate": "2026-12-13",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00017",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "J1",
+        "浦和レッズ",
+        "海外移籍"
+      ],
+      "text": "2026年12月7日、浦和レッズのMFサミュエル・グスタフソンが母国スウェーデン1部のクラブへ完全移籍することが発表されました。その移籍先のクラブはどこでしょう？",
+      "options": [
+        "ハンマルビーIF",
+        "AIKソルナ",
+        "マルメFF",
+        "ユールゴーデンIF"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年12月7日、浦和レッズはMFグスタフソンがスウェーデンのハンマルビーIFへ完全移籍することを発表しました。12月末まで浦和に在籍する予定となっています。",
+      "trivia": "グスタフソンは浦和に加入して以降、正確なパスと中盤でのゲームメイクで主力として活躍し、多くのサポーターに愛されました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00018",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "J1",
+        "川崎フロンターレ",
+        "現役引退",
+        "記録"
+      ],
+      "text": "2026年12月19日のリーグ戦後に引退セレモニーが行われる川崎フロンターレの小林悠。彼がギネス世界記録に認定されている「J1リーグにおける最多記録」は何でしょう？",
+      "options": [
+        "途中出場からのゴール数",
+        "連続試合ゴール数",
+        "最年長ハットトリック",
+        "開幕戦でのゴール数"
+      ],
+      "answerIndex": 0,
+      "explanation": "小林悠はJ1リーグで途中出場から通算29ゴールを挙げており、これが「J1リーグにおける途中出場選手の最多得点数」としてギネス世界記録に認定されています。",
+      "trivia": "小林悠はJ1通算144得点で歴代7位の記録も持っており、かつてJ1得点王と最優秀選手賞のダブル受賞も果たしたストライカーです。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00019",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "J1",
+        "京都サンガF.C.",
+        "加入内定",
+        "高校サッカー"
+      ],
+      "text": "2026年12月7日、鹿児島・神村学園高校サッカー部で主将を務めるMF花城瑛汰が、2027年シーズンからJ1のクラブへ加入することが内定したと発表されました。その内定先のクラブはどこでしょう？",
+      "options": [
+        "京都サンガF.C.",
+        "ガンバ大阪",
+        "サガン鳥栖",
+        "アビスパ福岡"
+      ],
+      "answerIndex": 0,
+      "explanation": "神村学園高校の花城瑛汰は、2027年シーズンから京都サンガF.C.に加入することが内定しました。中盤での高い技術と展開力が持ち味の選手です。",
+      "trivia": "神村学園からは近年高卒でプロ入りする選手が続出しており、過去には福田師王などの優秀なタレントを輩出しています。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00020",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "J1",
+        "川崎フロンターレ",
+        "加入内定",
+        "大学サッカー"
+      ],
+      "text": "2026年12月8日にJリーグクラブへの加入内定記者会見の開催が案内された国士舘大学サッカー部。同部から川崎フロンターレへの加入が内定したストライカーは誰でしょう？",
+      "options": [
+        "本間凜",
+        "林禮蒼",
+        "工藤珠凜",
+        "後藤響"
+      ],
+      "answerIndex": 0,
+      "explanation": "国士舘大学からは、本間凜が川崎フロンターレに内定したほか、林禮蒼がセレッソ大阪、工藤珠凜がベガルタ仙台、後藤響が大分トリニータにそれぞれ内定しています。",
+      "trivia": "国士舘大学サッカー部は、2026年度の関東大学サッカー1部リーグで優勝を果たすなど、大学サッカー界を代表する強豪校です。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00021",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "J1",
+        "ヴィッセル神戸",
+        "加入内定",
+        "大学サッカー"
+      ],
+      "text": "2026年12月11日、順天堂大学サッカー部から3名の選手がJリーグクラブへ加入内定したことが発表されました。ヴィッセル神戸に加入が内定した入江羚介の主なポジションはどこでしょう？",
+      "options": [
+        "DF",
+        "FW",
+        "MF",
+        "GK"
+      ],
+      "answerIndex": 0,
+      "explanation": "順天堂大学のDF入江羚介がヴィッセル神戸に内定しました。他には同大学から松本琉雅がいわきFC、松田和輝がジュビロ磐田に内定しています。",
+      "trivia": "入江羚介は帝京高校の出身で、2026年の関東大学サッカーリーグ3部ではベストイレブンにも選出された実力派ディフェンダーです。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00022",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "天皇杯",
+        "横浜FC",
+        "FC東京",
+        "番狂わせ"
+      ],
+      "text": "2026年12月9日に行われた天皇杯ラウンド16で、J1で首位を走るFC東京をPK戦の末に破り、クラブ史上初のベスト8進出を果たしたJ2クラブはどこ？",
+      "options": [
+        "横浜FC",
+        "ファジアーノ岡山",
+        "ヴァンフォーレ甲府",
+        "ジェフユナイテッド千葉"
+      ],
+      "answerIndex": 0,
+      "explanation": "J2の横浜FCが2-2からのPK戦（4-3）でFC東京を下し、初の準々決勝進出を決めました。FC東京はシュート26本を放ちながらも敗退となりました。",
+      "trivia": "この試合でFC東京が放ったシュートは26本でしたが、得点は2点にとどまりました。一方の横浜FCは数少ないチャンスを確実にものにしました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-12-09",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00023",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "V・ファーレン長崎",
+        "監督交代",
+        "齊藤俊秀"
+      ],
+      "text": "V・ファーレン長崎は2026年12月、クラブを2度のJ1昇格に導いた高木琢也監督の退任を発表しました。後任として新監督に就任した、元日本代表DFは誰？",
+      "options": [
+        "齊藤俊秀",
+        "相馬直樹",
+        "名波浩",
+        "森保一"
+      ],
+      "answerIndex": 0,
+      "explanation": "長崎は12月上旬に高木監督の退任と齊藤俊秀氏の新監督就任を発表しました。J1残留に向けた危機感から、シーズン途中での監督交代に踏み切りました。",
+      "trivia": "高木前監督は退任後も、引き続きV・ファーレン長崎の取締役としてクラブの発展に尽力することが発表されています。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00024",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "日本サッカー協会",
+        "アビスパ福岡",
+        "ライセンス失効"
+      ],
+      "text": "2026年12月10日、日本サッカー協会（JFA）の理事会で指導者プロライセンスの「失効」という最も重い処分が報告された、直近までアビスパ福岡で監督を務めていた人物は誰？",
+      "options": [
+        "金明輝",
+        "城福浩",
+        "塚原真也",
+        "村上佑介"
+      ],
+      "answerIndex": 0,
+      "explanation": "サガン鳥栖時代に続き、アビスパ福岡でもコンプライアンスに抵触するハラスメント行為があったとして、JFAは金明輝氏のプロライセンス失効を決議しました。",
+      "trivia": "プロライセンスの失効はJFAの懲罰基準で最も重い処分ですが、指定された社会奉仕活動や研修などを完了すれば将来的な再取得の道は残されています。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00025",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "Jリーグ",
+        "コラボ",
+        "アニメ"
+      ],
+      "text": "2026年12月14日、Jリーグは2027年2月以降のJ1クラブのホームゲームでコラボデーなどを開催する「J.LEAGUE PLUS ULTRA」という企画を発表しました。コラボする大人気アニメ作品は何？",
+      "options": [
+        "僕のヒーローアカデミア",
+        "呪術廻戦",
+        "鬼滅の刃",
+        "ハイキュー!!"
+      ],
+      "answerIndex": 0,
+      "explanation": "Jリーグはアニメ『僕のヒーローアカデミア』とのコラボを発表しました。J1〜J3全60クラブのホームゲーム来場者にコラボカードセットがプレゼントされるなどの企画が予定されています。",
+      "trivia": "ヒロアカとのコラボデーでは、各クラブのユニフォームデザインを用いたキャラクターの描き下ろしビジュアルのバナー展示や限定グッズ販売が行われます。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00026",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "日本サッカー協会",
+        "新リーグ",
+        "リーグ再編"
+      ],
+      "text": "2026年12月10日、日本サッカー協会（JFA）は2028-29シーズンからJリーグ入会を目指すプロ志向のクラブによる新リーグを創設する構想を発表しました。この新リーグの仮称は何？",
+      "options": [
+        "Challenge League",
+        "JFA Premier League",
+        "J4 League",
+        "National Future League"
+      ],
+      "answerIndex": 0,
+      "explanation": "Jリーグが秋春制に移行したことに伴う再編で、J3への参入を目指すプロ志向のクラブと、アマチュア志向のクラブのリーグ体系を分離する「Challenge League（仮称）」の創設が発表されました。",
+      "trivia": "一部で「J4」とも報じられましたが、JFAの理事は「まだJリーグのクオリティを満たしていないクラブの集合体であり、J4とは呼ばない」と説明しています。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00027",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "Jリーグ",
+        "Sport Positive Leagues",
+        "鹿島アントラーズ",
+        "サステナビリティ"
+      ],
+      "text": "2026年12月8日、Jリーグが各クラブの気候変動対策を評価する「Sport Positive Leagues AWARDS 2026」を開催しました。最高スコアを獲得し、初代優勝クラブに輝いたのは？",
+      "options": [
+        "鹿島アントラーズ",
+        "ギラヴァンツ北九州",
+        "ジュビロ磐田",
+        "セレッソ大阪"
+      ],
+      "answerIndex": 0,
+      "explanation": "鹿島アントラーズはスタジアムのゴミ焼却率の大幅な低減や資源循環モデルの構築などの取り組みが評価され、見事Jリーグ全60クラブの頂点に立ちました。",
+      "trivia": "イングランドのプレミアリーグなどもこのSPLに参画しており、Jリーグはアジアのスポーツリーグとして初めて参画しました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00028",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j2",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "J2",
+        "ジュビロ磐田",
+        "アルビレックス新潟",
+        "大敗"
+      ],
+      "text": "2026年12月13日に行われたJ2リーグ第22節で、ジュビロ磐田は首位のアルビレックス新潟をホームに迎えましたが、クラブワーストタイとなる失点を喫し大敗しました。この試合のスコアは（磐田から見て）どうだった？",
+      "options": [
+        "0-6",
+        "0-5",
+        "1-6",
+        "1-7"
+      ],
+      "answerIndex": 0,
+      "explanation": "前半だけで3失点、後半にも3失点を喫した磐田は0-6で大敗。秋葉忠宏監督は試合後、「最悪な年越しになる」と厳しい表情で語りました。",
+      "trivia": "J2・J3リーグはこの第22節の終了をもってウィンターブレイクに入り、翌年2027年の2月下旬にリーグ戦が再開されます。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": 22,
+        "matchDate": "2026-12-13",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00029",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j3",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "FC大阪",
+        "スタジアム問題",
+        "花園ラグビー場",
+        "Jリーグ"
+      ],
+      "text": "ホームゲーム開催要件を満たせないことが確定し問題となっていたJリーグクラブで、2026年12月14日にスタジアム改修工事の着工予定を発表し、問題解消の目処が立ったのは？",
+      "options": [
+        "FC大阪",
+        "アスルクラロ沼津",
+        "奈良クラブ",
+        "ヴァンラーレ八戸"
+      ],
+      "answerIndex": 0,
+      "explanation": "FC大阪は暫定本拠地である「東大阪市花園ラグビー場」の使用日が確保できないトラブルが発生していましたが、第2グラウンドの改修工事を2027年1月より開始することを発表しました。",
+      "trivia": "Jリーグの規約では「リーグ戦のホームゲームの80％以上をホームスタジアムで開催する」と定められており、FC大阪はこれを満たせないため所定の手続きへ移行することが決まっていました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00030",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "高円宮杯",
+        "プレミアリーグ",
+        "セレッソ大阪",
+        "V・ファーレン長崎"
+      ],
+      "text": "2026年12月13日に行われた「高円宮杯 JFA U-18サッカープレミアリーグ 2026 プレーオフ」で、来季のプレミアリーグ昇格を決めた4チームのうち、JリーグクラブのユースチームはV・ファーレン長崎U-18と、もう一つはどこ？",
+      "options": [
+        "セレッソ大阪U-18",
+        "北海道コンサドーレ札幌U-18",
+        "ファジアーノ岡山U-18",
+        "ジュビロ磐田U-18"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年12月13日のプレーオフ決勝の結果、JクラブユースからはV・ファーレン長崎U-18とセレッソ大阪U-18が、高体連からは市立船橋高校と静岡学園高校が来季のプレミアリーグ昇格を決めました。",
+      "trivia": "V・ファーレン長崎U-18はトップチームのJ1昇格に続き、クラブの悲願であった高校年代最高峰リーグへの初昇格を果たしました。",
+      "referenceDate": "2026-12-14",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": "2026-12-13",
+        "publishDate": "2026-12-14",
+        "expiryDate": "2026-12-21",
+        "season": "2026-27"
+      }
+    }
+  ]
+}
