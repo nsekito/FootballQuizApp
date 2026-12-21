@@ -1,0 +1,1042 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-21T00:18:50Z",
+  "category": "match_recap",
+  "league_type": "j1",
+  "date": "2026-12-21",
+  "questions": [
+    {
+      "id": "w_00001",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "V・ファーレン長崎",
+        "浦和レッズ",
+        "吉田麻也",
+        "移籍"
+      ],
+      "text": "2026年12月19日に行われた明治安田J1リーグ第20節・V・ファーレン長崎vs浦和レッズの試合前に、地元である長崎への完全移籍加入が電撃発表された元日本代表キャプテンは誰？",
+      "options": [
+        "吉田麻也",
+        "長谷部誠",
+        "酒井宏樹",
+        "遠藤航"
+      ],
+      "answerIndex": 0,
+      "explanation": "アメリカ・MLSのLAギャラクシーを退団していた吉田麻也が、出身地である長崎のクラブに完全移籍することが試合前に発表され、スタジアムを大きく沸かせました。",
+      "trivia": "吉田選手は2009年に名古屋グランパスから欧州へ渡って以来、実に18年ぶりのJリーグ復帰となります。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00002",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "川崎フロンターレ",
+        "柏レイソル",
+        "小林悠",
+        "引退"
+      ],
+      "text": "2026年12月19日の明治安田J1リーグ第20節、川崎フロンターレvs柏レイソルで現役ラストマッチを迎えた川崎一筋17年のストライカーは誰？",
+      "options": [
+        "小林悠",
+        "大島僚太",
+        "家長昭博",
+        "登里享平"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年限りでの引退を表明していた小林悠は、この試合の後半途中から出場。チームも4-0で快勝し、有終の美を飾りました。",
+      "trivia": "小林悠は川崎FでJ1通算413試合出場、144得点を記録。2017年にはJ1得点王とMVPをダブル受賞したクラブのレジェンドです。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00003",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "サンフレッチェ広島",
+        "名古屋グランパス",
+        "J1"
+      ],
+      "text": "2026年12月19日の明治安田J1リーグ第20節で、名古屋グランパスを相手にアウェーで4-0の大勝を収めたクラブはどこ？",
+      "options": [
+        "サンフレッチェ広島",
+        "ガンバ大阪",
+        "鹿島アントラーズ",
+        "FC東京"
+      ],
+      "answerIndex": 0,
+      "explanation": "サンフレッチェ広島は前半だけで4ゴールを奪う猛攻を見せ、名古屋グランパスに4-0で快勝して年内最終戦を飾りました。",
+      "trivia": "サンフレッチェ広島は怪我人が多い中での試合でしたが、鮎川峻、川辺駿などのゴールで相手を圧倒しました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00004",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "ヴィッセル神戸",
+        "横浜F・マリノス",
+        "J1"
+      ],
+      "text": "2026年12月19日の明治安田J1リーグ第20節で、横浜F・マリノスに2-1で逆転勝利を収めたクラブはどこ？",
+      "options": [
+        "ヴィッセル神戸",
+        "京都サンガF.C.",
+        "FC町田ゼルビア",
+        "アビスパ福岡"
+      ],
+      "answerIndex": 0,
+      "explanation": "ヴィッセル神戸は前半6分に横浜FMに先制を許しましたが、マテウス・トゥーレルと武藤嘉紀のゴールで逆転し、2-1で勝利しました。",
+      "trivia": "ヴィッセル神戸は現在AFCチャンピオンズリーグエリート（ACLE）でも並行して過密日程を戦っています。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00005",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "ジェフユナイテッド千葉",
+        "セレッソ大阪",
+        "J1"
+      ],
+      "text": "2026年12月20日に行われた明治安田J1リーグ第20節で、セレッソ大阪を1-0で下したクラブはどこ？",
+      "options": [
+        "ジェフユナイテッド千葉",
+        "FC東京",
+        "ガンバ大阪",
+        "水戸ホーリーホック"
+      ],
+      "answerIndex": 0,
+      "explanation": "ジェフユナイテッド千葉はホームでセレッソ大阪と対戦し、1-0で勝利してウインターブレイク（冬の中断期間）に入りました。",
+      "trivia": "この試合、敗れたセレッソ大阪はシュート20本を放ちながらも無得点に終わる悔しい結果となりました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-20",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00006",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "川崎フロンターレ",
+        "柏レイソル",
+        "伊藤達哉",
+        "J1"
+      ],
+      "text": "2026年12月19日の明治安田J1リーグ第20節・川崎フロンターレvs柏レイソルの試合で、2ゴールを挙げて小林悠の引退試合に花を添えた川崎の選手は誰？",
+      "options": [
+        "伊藤達哉",
+        "脇坂泰斗",
+        "マルシーニョ",
+        "家長昭博"
+      ],
+      "answerIndex": 0,
+      "explanation": "0-0で折り返した後半、伊藤達哉が46分と59分に立て続けにゴールを決め、チームの4-0での大勝に大きく貢献しました。",
+      "trivia": "この日、川崎フロンターレの他の得点者は脇坂泰斗とマルシーニョでした。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00007",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "アビスパ福岡",
+        "清水エスパルス",
+        "ジャーメイン良",
+        "J1"
+      ],
+      "text": "2026年12月19日の明治安田J1リーグ第20節、アビスパ福岡vs清水エスパルスは1-1の引き分けに終わりました。清水の同点ゴールを決めた選手は誰？",
+      "options": [
+        "ジャーメイン良",
+        "北川航也",
+        "中村俊輔",
+        "宇野禅斗"
+      ],
+      "answerIndex": 0,
+      "explanation": "0-1とリードを許していた後半31分、FWジャーメイン良が右クロスを頭で合わせて同点ゴールを決め、チームを敗戦から救いました。",
+      "trivia": "ジャーメイン良はこのゴールで公式戦3試合連続の得点と、好調を維持して年内の試合を終えました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00008",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "V・ファーレン長崎",
+        "浦和レッズ",
+        "保田堅心",
+        "J1"
+      ],
+      "text": "2026年12月19日の明治安田J1リーグ第20節、V・ファーレン長崎vs浦和レッズの試合で、長崎の同点ゴールを決めた選手は誰？",
+      "options": [
+        "保田堅心",
+        "フアンマ・デルガド",
+        "マテウス・ジェズス",
+        "マルコス・ギリェルメ"
+      ],
+      "answerIndex": 0,
+      "explanation": "前半終了間際に浦和の渡邊凌磨に先制を許しましたが、後半21分（66分）に保田堅心のミドルシュートで長崎が同点に追いつき、1-1のドローで終了しました。",
+      "trivia": "保田堅心はサガン鳥栖や大分トリニータのアカデミーを経てプロ入りした若手MFです。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00009",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "U-21 Jリーグ",
+        "浦和レッズ",
+        "ファジアーノ岡山"
+      ],
+      "text": "2026年12月19日に行われた「2026/27 U-21 Jリーグ 交流戦ラウンド」第6節のU-21浦和レッズvsU-21ファジアーノ岡山（3-1で浦和が勝利）は、どの会場で行われた？",
+      "options": [
+        "埼玉スタジアム2002 第2グラウンド",
+        "浦和駒場スタジアム",
+        "大原サッカー場",
+        "シティライトスタジアム"
+      ],
+      "answerIndex": 0,
+      "explanation": "若手選手の出場機会を創出するために新設された「U-21 Jリーグ」のこの試合は、埼玉スタジアム2002の第2グラウンドで開催されました。",
+      "trivia": "この試合では田中義峯、福田誠人、小川直澄がゴールを挙げ、浦和が逆転勝利を収めています。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 6,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00010",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "試合・結果",
+      "categoryId": "weekly-jp-match",
+      "tags": [
+        "セレッソ大阪",
+        "ジェフユナイテッド千葉",
+        "大島康明",
+        "監督"
+      ],
+      "text": "2026年12月20日の明治安田J1リーグ第20節・ジェフユナイテッド千葉vsセレッソ大阪の試合で、パブロ・マチン監督の退任を受けてセレッソ大阪の暫定指揮を執ったコーチは誰？",
+      "options": [
+        "大島康明",
+        "小菊昭雄",
+        "尹晶煥",
+        "羽田憲司"
+      ],
+      "answerIndex": 0,
+      "explanation": "セレッソ大阪はパブロ・マチン監督の退任に伴い、大島康明コーチが暫定的に指揮を執ってこの年内最終戦に臨みましたが、0-1で敗れました。",
+      "trivia": "セレッソ大阪はこの敗戦により、ウインターブレイクをJ2降格圏と勝ち点1差の17位という厳しい順位で迎えることになりました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-20",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00011",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "J1",
+        "順位",
+        "FC東京"
+      ],
+      "text": "秋春制に移行した2026-27シーズンのJ1リーグにおいて、2026年12月19日に行われた年内最終戦（第20節）を終えて、首位でウィンターブレイク（中断期間）に突入したクラブはどこでしょう？",
+      "options": [
+        "FC東京",
+        "サンフレッチェ広島",
+        "FC町田ゼルビア",
+        "ヴィッセル神戸"
+      ],
+      "answerIndex": 0,
+      "explanation": "FC東京は水戸ホーリーホックとスコアレスドローに終わったものの、勝ち点45で首位ターンを果たしました。2位広島とは勝ち点7差をつけて独走態勢に入っています。",
+      "trivia": "今季のFC東京は第20節までにわずか1敗しかしておらず、安定した戦いぶりを見せています。総失点数12もリーグで最も少ない数字です。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00012",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "J1",
+        "川崎フロンターレ",
+        "引退"
+      ],
+      "text": "2026年12月19日のJ1第20節で、現役ラストマッチを4-0の快勝で飾った、川崎フロンターレ一筋17年のストライカーは誰でしょう？",
+      "options": [
+        "小林悠",
+        "中村憲剛",
+        "家長昭博",
+        "大島僚太"
+      ],
+      "answerIndex": 0,
+      "explanation": "2010年の加入から17年間川崎フロンターレでプレーした小林悠が現役引退を迎えました。柏レイソル戦後には引退セレモニーが行われました。",
+      "trivia": "小林悠はJ1通算144得点という偉大な記録を残しました。サポーターからは愛着を込めて「ユウ」と呼ばれ、幾度となく劇的なゴールで等々力を沸かせました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00013",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "J1",
+        "順位",
+        "降格圏",
+        "東京ヴェルディ"
+      ],
+      "text": "2026-27シーズンのJ1リーグで、2026年12月19日の第20節に敗れ、降格圏の18位で年を越す（ウィンターブレイクに入る）ことになった東京のクラブはどこでしょう？",
+      "options": [
+        "東京ヴェルディ",
+        "セレッソ大阪",
+        "浦和レッズ",
+        "ジュビロ磐田"
+      ],
+      "answerIndex": 0,
+      "explanation": "東京ヴェルディは12月19日の鹿島アントラーズ戦に1-2で敗れ、勝ち点18で降格圏となる18位のまま年内のリーグ戦を終えました。",
+      "trivia": "試合後、相馬直樹監督は「勇気のなさで相手のペースになってしまった」と振り返り、中断期間でのチームのベース底上げを課題に挙げました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00014",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "J1",
+        "順位",
+        "サンフレッチェ広島"
+      ],
+      "text": "2026年12月19日のJ1第20節で名古屋グランパスに4-0で大勝し、柏レイソルと勝ち点38で並びながらも得失点差で2位に浮上したクラブはどこでしょう？",
+      "options": [
+        "サンフレッチェ広島",
+        "ヴィッセル神戸",
+        "鹿島アントラーズ",
+        "横浜F・マリノス"
+      ],
+      "answerIndex": 0,
+      "explanation": "サンフレッチェ広島はアウェイで名古屋グランパスに快勝して勝ち点を38に伸ばし、川崎Fに敗れた柏レイソルを抜いて単独2位に浮上しました。",
+      "trivia": "広島は第20節までにリーグトップとなる44得点を記録しており、高い得点力を誇る攻撃陣の爆発力が2位躍進の大きな原動力となっています。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00015",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "J1",
+        "得点ランキング",
+        "スタッツ"
+      ],
+      "text": "2026年12月20日時点での2026-27シーズンJ1リーグ得点ランキングにおいて、15得点を挙げて単独トップに立っている外国人選手は誰でしょう？",
+      "options": [
+        "レオ・セアラ",
+        "ラファエル・エリアス",
+        "マルシーニョ",
+        "マテウス・サヴィオ"
+      ],
+      "answerIndex": 0,
+      "explanation": "鹿島アントラーズのレオ・セアラが15得点でトップを独走しており、2位の鈴木章斗（広島）の12得点に差をつけています。",
+      "trivia": "レオ・セアラは12月19日の東京ヴェルディ戦でも、柴崎岳のクロスボールから見事なヘディングシュートを叩き込み、貴重な先制ゴールをマークしました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00016",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "順位・スタッツ",
+      "categoryId": "weekly-jp-standings",
+      "tags": [
+        "J1",
+        "日程",
+        "秋春制"
+      ],
+      "text": "秋春制へ移行した2026-27シーズンのJ1リーグは、2026年12月19日に行われた第何節を最後に、約2ヶ月間のウィンターブレイク（冬の中断期間）に入ったでしょう？",
+      "options": [
+        "第20節",
+        "第18節",
+        "第19節",
+        "第21節"
+      ],
+      "answerIndex": 0,
+      "explanation": "全38節で行われる今シーズンのJ1リーグは、12月19日の第20節で年内の全日程を消化し、2027年2月のリーグ戦再開まで中断期間に入りました。",
+      "trivia": "これまでの春秋制では12月上旬にシーズンが完全に終了していましたが、秋春制移行により12月後半から2月中旬までが冬休みとして設定されるようになりました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00017",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "吉田麻也",
+        "V・ファーレン長崎",
+        "移籍",
+        "Jリーグ復帰"
+      ],
+      "text": "2026年12月19日、LAギャラクシーを退団した元日本代表DF吉田麻也が、18年ぶりにJリーグへ復帰することが発表されました。完全移籍で加入するクラブはどこでしょう？",
+      "options": [
+        "V・ファーレン長崎",
+        "名古屋グランパス",
+        "サガン鳥栖",
+        "アビスパ福岡"
+      ],
+      "answerIndex": 0,
+      "explanation": "長崎県出身の吉田麻也は、故郷であるV・ファーレン長崎に完全移籍で加入することが発表されました。Jリーグでのプレーは2009年以来となります。",
+      "trivia": "吉田麻也は長崎県長崎市出身ですが、プロデビューは長崎のクラブではなく名古屋グランパスの下部組織から昇格して果たしました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00018",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "今野泰幸",
+        "南葛SC",
+        "現役引退",
+        "日本代表"
+      ],
+      "text": "2026年12月20日、関東サッカーリーグ1部の南葛SCに所属する元日本代表のベテランMFが現役引退を発表しました。引退後はクラブのアンバサダーに就任するこの選手は誰でしょう？",
+      "options": [
+        "今野泰幸",
+        "長谷部誠",
+        "遠藤保仁",
+        "中村俊輔"
+      ],
+      "answerIndex": 0,
+      "explanation": "ワールドカップに2度出場した元日本代表の今野泰幸が、43歳で現役引退を発表しました。引退後は南葛SCのアンバサダーに就任することが決まっています。",
+      "trivia": "今野泰幸は25年間のプロ生活の中で、コンサドーレ札幌、FC東京、ガンバ大阪、ジュビロ磐田、南葛SCの計5クラブでプレーしました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00019",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "小林悠",
+        "川崎フロンターレ",
+        "現役引退",
+        "J1記録"
+      ],
+      "text": "2026年12月19日の柏レイソル戦を最後に現役を引退した川崎フロンターレの小林悠は、J1通算144得点（歴代7位）という記録を残しました。彼が保持しているもう一つのJ1記録はどれでしょう？",
+      "options": [
+        "途中出場での最多得点",
+        "連続試合得点",
+        "最年長ハットトリック",
+        "シーズン最多得点"
+      ],
+      "answerIndex": 0,
+      "explanation": "小林悠はJ1通算144得点のうち、途中出場から最多となる29得点を記録しており、勝負強いストライカーとして川崎フロンターレを牽引しました。",
+      "trivia": "小林悠の功績を称え、引退試合は翌年の6月12日にU等々力で開催されることがクラブから発表されています。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00020",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "大久保智明",
+        "柏レイソル",
+        "浦和レッズ",
+        "移籍"
+      ],
+      "text": "2026年12月15日、浦和レッズから同じJ1リーグのクラブへ完全移籍することが発表されたMF大久保智明の移籍先はどこでしょう？",
+      "options": [
+        "柏レイソル",
+        "FC東京",
+        "横浜F・マリノス",
+        "鹿島アントラーズ"
+      ],
+      "answerIndex": 0,
+      "explanation": "大久保智明はプロ入りから長年プレーした浦和レッズを離れ、柏レイソルへ完全移籍することが発表されました。",
+      "trivia": "大久保智明は東京ヴェルディの下部組織出身で、中央大へ進学したのちに浦和レッズへ加入しプロキャリアをスタートさせました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00021",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j3",
+      "team": null,
+      "teamId": null,
+      "category": "選手の動向",
+      "categoryId": "weekly-jp-player",
+      "tags": [
+        "加納大",
+        "AC長野パルセイロ",
+        "福井ユナイテッドFC",
+        "移籍"
+      ],
+      "text": "2026年12月15日、北信越1部の福井ユナイテッドFCへの期限付き移籍期間を終え、AC長野パルセイロへ復帰することが発表されたFWは誰でしょう？",
+      "options": [
+        "加納大",
+        "近藤貴司",
+        "浮田健誠",
+        "木原励"
+      ],
+      "answerIndex": 0,
+      "explanation": "福井ユナイテッドFCで半年間プレーした加納大は、期限付き移籍からAC長野パルセイロへ復帰することが発表されました。",
+      "trivia": "加納大は天皇杯で長野パルセイロと対戦した際に、長野サポーターからの温かい声援を受けたことが復帰への強い思いに繋がったとコメントしています。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00022",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "セレッソ大阪",
+        "監督交代",
+        "パブロ・マチン"
+      ],
+      "text": "2026年12月15日、明治安田J1リーグで17位に低迷していることを受け、パブロ・マチン監督との契約解除を発表したクラブはどれ？",
+      "options": [
+        "セレッソ大阪",
+        "アビスパ福岡",
+        "京都サンガF.C.",
+        "柏レイソル"
+      ],
+      "answerIndex": 0,
+      "explanation": "セレッソ大阪は今季からパブロ・マチン監督が就任していましたが、19節終了時点で降格圏目前の17位に沈んでおり、12月15日に同監督との契約解除を決断しました。",
+      "trivia": "マチン監督はスペイン出身で、過去にジローナを創設以来初のラ・リーガ昇格に導いた実績を持っています。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00023",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "V・ファーレン長崎",
+        "吉田麻也",
+        "移籍"
+      ],
+      "text": "2026年12月19日、LAギャラクシーを退団した元日本代表主将のDF吉田麻也が、完全移籍で加入することが発表されたJ1クラブはどこ？",
+      "options": [
+        "V・ファーレン長崎",
+        "名古屋グランパス",
+        "サガン鳥栖",
+        "アビスパ福岡"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年12月19日、V・ファーレン長崎がDF吉田麻也の完全移籍での加入を発表しました。長崎県出身の吉田にとって、地元クラブでの再出発となります。",
+      "trivia": "吉田選手は長崎県長崎市出身ですが、プロ入り後に長崎のクラブでプレーするのはこれが初めてとなります。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00024",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "Jリーグ",
+        "コラボ",
+        "僕のヒーローアカデミア"
+      ],
+      "text": "2026年12月14日、Jリーグはある大人気アニメとの初コラボレーション企画「J.LEAGUE PLUS ULTRA」の実施を発表しました。そのアニメ作品は何？",
+      "options": [
+        "僕のヒーローアカデミア",
+        "呪術廻戦",
+        "鬼滅の刃",
+        "ブルーロック"
+      ],
+      "answerIndex": 0,
+      "explanation": "Jリーグはアニメ『僕のヒーローアカデミア』との初コラボを発表しました。リーグ再開となる2027年2月から、J1クラブを対象としたコラボデーなどが開催されます。",
+      "trivia": "主人公の緑谷出久をはじめとした登場キャラクターたちが、各クラブのユニフォームを着用した描き下ろしビジュアルも公開され話題を呼びました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00025",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "ウインターブレーク",
+        "秋春制",
+        "日程"
+      ],
+      "text": "2026-27シーズンから秋春制に移行したJリーグは、12月中旬から初の「ウインターブレーク（冬季中断）」に入りました。J1リーグの再開はいつ予定されている？",
+      "options": [
+        "2027年2月13日",
+        "2027年1月15日",
+        "2027年3月1日",
+        "2027年2月28日"
+      ],
+      "answerIndex": 0,
+      "explanation": "初の秋春制となった2026-27シーズンでは、降雪などを考慮しウインターブレークが設けられました。J1は12月19日の第20節で中断し、2月13日に再開する予定です。",
+      "trivia": "J1は約8週間、J2・J3は約10週間の長期中断となります。各クラブはこの期間を利用してキャンプや休養を取り、シーズン後半戦に備えます。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00026",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "クラブ・リーグの動向",
+      "categoryId": "weekly-jp-club",
+      "tags": [
+        "川崎フロンターレ",
+        "小林悠",
+        "引退試合"
+      ],
+      "text": "2026年12月19日に行われた明治安田J1リーグ第20節の柏レイソル戦は、川崎フロンターレ一筋で活躍したFW小林悠の現役ラストマッチとなりました。この試合で川崎は何対何で勝利を収めた？",
+      "options": [
+        "4-0",
+        "2-1",
+        "3-0",
+        "1-0"
+      ],
+      "answerIndex": 0,
+      "explanation": "年内最終戦となった柏レイソル戦は、伊藤達哉の2ゴールや脇坂泰斗、マルシーニョのゴールにより、川崎が4-0で快勝しました。引退を表明していた小林悠のラストマッチを勝利で飾りました。",
+      "trivia": "小林悠は川崎フロンターレの黄金時代を支えた絶対的ストライカーで、最後の勇姿を見届けようと等々力のスタンドには超満員のファンが駆けつけました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 20,
+        "matchDate": "2026-12-19",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00027",
+      "quizType": "weekly",
+      "difficulty": "easy",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "V・ファーレン長崎",
+        "吉田麻也",
+        "移籍"
+      ],
+      "text": "2026年12月19日、LAギャラクシーに所属していた元日本代表DF吉田麻也が完全移籍で加入することで基本合意したと電撃発表したJリーグのクラブはどこでしょう？",
+      "options": [
+        "V・ファーレン長崎",
+        "名古屋グランパス",
+        "サガン鳥栖",
+        "アビスパ福岡"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年12月19日、V・ファーレン長崎はLAギャラクシーから吉田麻也が完全移籍で加入することで基本合意したと発表しました。長崎県出身の彼にとって、2009年の名古屋グランパス時代以来、18年ぶりのJリーグ復帰となります。",
+      "trivia": "クラブを通じた発表で吉田は「長崎の皆さん、帰ってきたばい。懐かしさで帰ってきたのではなく、勝つために帰ってきました」と熱いコメントを残し、大きな話題を呼びました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00028",
+      "quizType": "weekly",
+      "difficulty": "normal",
+      "region": "japan",
+      "league": null,
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "JFA",
+        "Jリーグ",
+        "新リーグ創設"
+      ],
+      "text": "2026年12月、日本サッカー協会（JFA）は第1種リーグ構造を再編し、2028年夏にJリーグ入会を目指すクラブによる「新リーグ」を創設することを決議しました。この新リーグの仮称は何でしょう？",
+      "options": [
+        "Challenge League",
+        "J4リーグ",
+        "JFLプレミア",
+        "Future League"
+      ],
+      "answerIndex": 0,
+      "explanation": "日本サッカー協会は、プロ志向とアマチュア志向のダブルピラミッドへ第1種リーグ構造を再編し、2028年夏（2028/29シーズン）からJリーグ入会を目指すクラブによる仮称「Challenge League」を創設することを決議しました。",
+      "trivia": "この新リーグ構想はJリーグ入りを目指すクラブにとっての新しい登竜門となる予定で、現在のJFLや地域リーグの構造にも今後大きな影響を与えることになります。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00029",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j1",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "名古屋グランパス",
+        "水戸ホーリーホック",
+        "オウンゴール",
+        "珍事"
+      ],
+      "text": "2026年12月15日に行われた明治安田J1リーグ第19節の名古屋グランパス対水戸ホーリーホックは1-1の引き分けに終わりました。この試合で記録された、得点に関する非常に珍しい出来事は何でしょう？",
+      "options": [
+        "両チームの得点がどちらもオウンゴールだった",
+        "試合の最初と最後のプレーがどちらもゴールだった",
+        "両チームともゴールキーパーが得点を決めた",
+        "両チームの得点がどちらもハーフウェーラインからのシュートだった"
+      ],
+      "answerIndex": 0,
+      "explanation": "この試合では、前半アディショナルタイムに名古屋側が、後半17分に水戸側がそれぞれオウンゴールで得点し、両チームの全得点がオウンゴールという珍しい形で1-1の同点に終わりました。",
+      "trivia": "両チームの得点が「オウンゴールのみ」で引き分けになる試合はプロの公式戦においては非常に稀なケースであり、ファンの間でも珍事として大きく話題になりました。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": 19,
+        "matchDate": "2026-12-15",
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    },
+    {
+      "id": "w_00030",
+      "quizType": "weekly",
+      "difficulty": "hard",
+      "region": "japan",
+      "league": "j2",
+      "team": null,
+      "teamId": null,
+      "category": "今週の注目ニュース",
+      "categoryId": "weekly-jp-buzz",
+      "tags": [
+        "モンテディオ山形",
+        "新スタジアム",
+        "LEDビジョン"
+      ],
+      "text": "2026年12月16日、2028年開業予定のモンテディオ山形の新スタジアムにおいて、Jリーグホームスタジアムで国内最大となる「超大型LEDビジョン」の設置が発表されました。このメインビジョンの横幅は何メートルでしょう？",
+      "options": [
+        "56メートル",
+        "35メートル",
+        "42メートル",
+        "68メートル"
+      ],
+      "answerIndex": 0,
+      "explanation": "2026年12月16日、モンテディオ山形の新スタジアムに横幅56メートルの国内最大の超大型LEDビジョンを設置することが発表されました。現在のホームスタジアムのビジョンと比較して横幅は4倍となります。",
+      "trivia": "このビジョンはスタジアム内（観客席側）だけでなく、スタジアムの外側（場外広場向き）にも画面を備えた「両面ビジョン」仕様となっており、試合がない日もパブリックビューイング等で地域を盛り上げるために活用される予定です。",
+      "referenceDate": "2026-12-21",
+      "weeklyMeta": {
+        "matchweek": null,
+        "matchDate": null,
+        "publishDate": "2026-12-21",
+        "expiryDate": "2026-12-28",
+        "season": "2026-27"
+      }
+    }
+  ]
+}
